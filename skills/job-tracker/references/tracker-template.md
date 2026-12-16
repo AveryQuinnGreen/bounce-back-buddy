@@ -1,6 +1,6 @@
 # Job tracker page
 
-This is the Bounce Back Buddy tracker: one self-contained HTML page, with no outside scripts, fonts or tracking. To show it, make an HTML artifact from the code below, changing only the two values the job tracker skill names (`SETTINGS` and `SEED`). Keep everything else exactly as it is.
+This is the Bounce Back Buddy tracker: one self-contained HTML page, with no outside scripts, fonts or tracking. To show it, make an HTML artifact from the code below, changing only the two values the job tracker skill names (`PREFS` and `SEED`). Keep everything else exactly as it is.
 
 ```html
 <!DOCTYPE html>
@@ -157,15 +157,15 @@ This is the Bounce Back Buddy tracker: one self-contained HTML page, with no out
 
 <script>
 const SEED = /*BBB_SEED_START*/{"updatedAt": 0, "applications": [], "outreach": []}/*BBB_SEED_END*/;
-const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "weeklyGoal": 5}/*BBB_SETTINGS_END*/;
+const PREFS = /*BBB_PREFS_START*/{"name": "", "thankYouNotes": true, "weeklyGoal": 5}/*BBB_PREFS_END*/;
 
 (function () {
   const apps = Array.isArray(SEED.applications) ? SEED.applications : [];
   const people = Array.isArray(SEED.outreach) ? SEED.outreach : [];
   const PSTAT = ["To reach out", "Sent", "Replied", "Meeting set", "Closed"];
   const pstat = (p) => PSTAT.includes(p.status) ? p.status : "To reach out";
-  const goal = Math.max(1, Number(SETTINGS.weeklyGoal) || 5);
-  const thanks = SETTINGS.thankYouNotes !== false;
+  const goal = Math.max(1, Number(PREFS.weeklyGoal) || 5);
+  const thanks = PREFS.thankYouNotes !== false;
   const now = new Date();
   const DAY = 86400000;
   const byId = (id) => document.getElementById(id);
@@ -199,7 +199,7 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
   const thanksSent = allIv.filter((x) => x.iv.thankYouSent).length;
 
   // Hello and stats
-  const name = String(SETTINGS.name || "").trim();
+  const name = String(PREFS.name || "").trim();
   byId("hello").textContent = name ? "Hey " + name + ", here's your search" : "Here's your job search";
   const interviewingNow = apps.filter((a) => stageOf(a) === "Interviewing").length;
   const responses = applied.filter((a) => ["Interviewing", "Offer"].includes(stageOf(a)) || (a.interviews || []).length).length;

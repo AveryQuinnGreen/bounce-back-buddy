@@ -24,14 +24,9 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 - Optional: connect your mail and calendar to Claude. With mail, Buddy spots recruiter replies and interview invites and offers to log them. With your calendar, it sees interviews coming and can add your reminders and job search hours (only after you say OK). Without them, everything else still works, and Buddy gives you a calendar file to import instead.
 - Nothing else. Your resumes and cover letters are made as Claude Docs, right inside Claude, and you export them to PDF or Word. If your workplace admin has turned Claude Docs off, Buddy makes Word or Google Docs files instead.
 
-## Install it (no terminal needed)
+## Get it
 
-1. In Claude on the web or the desktop app, open **Customize**, then **Plugins**.
-2. Click **Add**, choose **Add marketplace**, then **Add from a repository**.
-3. Paste this repository's address: `AveryQuinnGreen/bounce-back-buddy`
-4. Find **Bounce Back Buddy** in the list and install it.
-
-Using Claude Code? Run `/plugin marketplace add AveryQuinnGreen/bounce-back-buddy`, then `/plugin install bounce-back-buddy@bounce-back-buddy`.
+Bounce Back Buddy is waiting for review in Claude's plugin directory. Once it's approved, look for **Bounce Back Buddy** in the directory and add it from there.
 
 ## Start
 

@@ -17,7 +17,7 @@ The applications, and the people to reach out to, live in the "Applications" sec
 The tracker is the HTML page in `references/tracker-template.md`. Make it as an HTML artifact, filling in two values and changing nothing else:
 
 - `SEED`, between `/*BBB_SEED_START*/` and `/*BBB_SEED_END*/`: the JSON from the "Applications" section, with `updatedAt` set to the current time in milliseconds since 1970.
-- `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` (true or false, from the Career profile), and `weeklyGoal`, the number of applications they're aiming for each week (5 unless they picked another number).
+- `PREFS`, between `/*BBB_PREFS_START*/` and `/*BBB_PREFS_END*/`: their first name, `thankYouNotes` (true or false, from the Career profile), and `weeklyGoal`, the number of applications they're aiming for each week (5 unless they picked another number).
 
 The page shows their totals, a weekly goal ring with a streak, what's due next (thank-you notes, follow-ups, upcoming interviews, people to nudge), their pipeline from Saved to Offer, "Your people" (who to reach out to, why, and where each one stands), and milestones they unlock, with a little confetti for an offer. It's read-only on purpose.
 
