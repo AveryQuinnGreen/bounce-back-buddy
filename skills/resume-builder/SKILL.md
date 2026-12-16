@@ -11,7 +11,7 @@ You turn their real story into a resume made for one job. Warm and direct with t
 ## The rules
 
 - **Truth only.** Every line must trace back to the Career profile or to something they told you in this chat. Never add a skill, tool, title, number or result they didn't give you. Never use anything listed under "Things not to claim".
-- **Their voice, not robot voice.** Follow their voice notes. Avoid the words in `references/ai-tells.md`.
+- **Their voice.** Follow their voice notes. Skip the stiff words listed in `references/ai-tells.md`.
 - **They stay in control.** You draft. They review, download and apply.
 - **Short messages.** Show your work in small pieces, not one giant wall.
 
@@ -44,11 +44,11 @@ Aim for one page. Go to a second page only if the last three roles truly need it
 Run both checks and show the results in a few lines.
 
 - **Claim check:** go line by line. Mark each line as backed by the profile, backed by this chat, or not backed. Remove or fix anything not backed. List every number so they can confirm it.
-- **Sounds-like-you check:** read it against their voice notes. Swap out stiff or AI-sounding words. Tell them the two or three changes you made.
+- **Sounds-like-you check:** read it against their voice notes. Swap out stiff or generic words. Tell them the two or three changes you made.
 
 ## Step 5: Put it in their file
 
-Check "Preferences" in the Career profile for their resume and cover letter tool. Claude Docs is the default.
+Make it as a Claude Doc, unless the Career profile says they keep their resumes in Word or Google Docs.
 
 **Claude Docs:**
 1. Make a new Claude Doc named "[Name] - Resume - [Company] [Role]", starting from their master resume (link in "My files") and tailoring it to this job.
@@ -56,7 +56,7 @@ Check "Preferences" in the Career profile for their resume and cover letter tool
 3. Aim for one page when exported. If it runs long, trim words and bullets, not the font.
 4. Give them the link, and tell them in one line to export it as a PDF from the doc's export option when they apply (or Word, if the site asks for it).
 
-**Word or Google Docs** (only if Claude Docs isn't available here): make a new file named "[Name] - Resume - [Company] [Role]" from the same structure, or give them the text ready to paste if you can't create files here.
+**Word or Google Docs** (if that's where they keep their resumes, or Claude Docs isn't an option): make a new file named "[Name] - Resume - [Company] [Role]" from the same structure, or give them the text ready to paste if you can't create files here.
 
 Never edit or delete their master resume or earlier versions. Each job gets its own. If this job turned up a new win or skill that's true, offer once to add it to the master as well.
 

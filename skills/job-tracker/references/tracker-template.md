@@ -104,7 +104,7 @@ This is the Bounce Back Buddy tracker: one self-contained HTML page, with no out
 <canvas id="confetti"></canvas>
 <div class="wrap">
   <section class="hero">
-    <div class="buddy" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="14 16 172 172"><path d="M40,82 Q45.0,56.0 58,30 Q76.0,46.0 86,62 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/><path d="M52.8,69.0 L59.5,42.6 L70.7,54.0 Z" fill="#CFC3EC" stroke="#CFC3EC" stroke-width="4" stroke-linejoin="round"/><path d="M114,62 Q124.0,46.0 142,30 Q155.0,56.0 160,82 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/><path d="M129.3,54.0 L140.5,42.6 L147.2,69.0 Z" fill="#CFC3EC" stroke="#CFC3EC" stroke-width="4" stroke-linejoin="round"/><ellipse cx="100.0" cy="112.0" rx="56.0" ry="48.0" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="155.7" cy="116.8" r="15.0" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="150.4" cy="132.8" r="16.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="139.1" cy="146.4" r="13.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="123.0" cy="155.8" r="15.9" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="104.2" cy="159.9" r="15.3" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="84.8" cy="158.2" r="13.7" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="67.3" cy="151.0" r="16.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="53.7" cy="139.0" r="14.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="45.7" cy="123.8" r="14.3" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="44.3" cy="107.2" r="16.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="49.6" cy="91.2" r="13.7" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="60.9" cy="77.6" r="15.2" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="77.0" cy="68.2" r="15.9" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="95.8" cy="64.1" r="13.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="115.2" cy="65.8" r="16.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="132.7" cy="73.0" r="15.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="146.3" cy="85.0" r="13.8" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="154.3" cy="100.2" r="16.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><ellipse cx="100.0" cy="112.0" rx="56.0" ry="48.0" fill="#FFFFFF"/><circle cx="155.7" cy="116.8" r="15.0" fill="#FFFFFF"/><circle cx="150.4" cy="132.8" r="16.1" fill="#FFFFFF"/><circle cx="139.1" cy="146.4" r="13.5" fill="#FFFFFF"/><circle cx="123.0" cy="155.8" r="15.9" fill="#FFFFFF"/><circle cx="104.2" cy="159.9" r="15.3" fill="#FFFFFF"/><circle cx="84.8" cy="158.2" r="13.7" fill="#FFFFFF"/><circle cx="67.3" cy="151.0" r="16.4" fill="#FFFFFF"/><circle cx="53.7" cy="139.0" r="14.4" fill="#FFFFFF"/><circle cx="45.7" cy="123.8" r="14.3" fill="#FFFFFF"/><circle cx="44.3" cy="107.2" r="16.4" fill="#FFFFFF"/><circle cx="49.6" cy="91.2" r="13.7" fill="#FFFFFF"/><circle cx="60.9" cy="77.6" r="15.2" fill="#FFFFFF"/><circle cx="77.0" cy="68.2" r="15.9" fill="#FFFFFF"/><circle cx="95.8" cy="64.1" r="13.5" fill="#FFFFFF"/><circle cx="115.2" cy="65.8" r="16.1" fill="#FFFFFF"/><circle cx="132.7" cy="73.0" r="15.1" fill="#FFFFFF"/><circle cx="146.3" cy="85.0" r="13.8" fill="#FFFFFF"/><circle cx="154.3" cy="100.2" r="16.5" fill="#FFFFFF"/><ellipse cx="78.0" cy="108.0" rx="7.5" ry="9.0" fill="#2B2B2B"/><circle cx="80.6" cy="104.8" r="2.8" fill="#FFFFFF"/><ellipse cx="72.0" cy="123.0" rx="7.0" ry="4.5" fill="#CFC3EC" opacity="0.9"/><ellipse cx="122.0" cy="108.0" rx="7.5" ry="9.0" fill="#2B2B2B"/><circle cx="124.6" cy="104.8" r="2.8" fill="#FFFFFF"/><ellipse cx="128.0" cy="123.0" rx="7.0" ry="4.5" fill="#CFC3EC" opacity="0.9"/><path d="M93.0,120.0 Q100.0,116.0 107.0,120.0 Q105.0,127.0 100.0,128.0 Q95.0,127.0 93.0,120.0 Z" fill="#2B2B2B"/><path d="M95.0,133.0 Q95.0,144.0 100.0,144.0 Q105.0,144.0 105.0,133.0 Z" fill="#E9A8B8" stroke="#2B2B2B" stroke-width="2.4" stroke-linejoin="round"/><path d="M89.0,130.0 Q94.0,136.0 100.0,130.0 Q106.0,136.0 111.0,130.0" fill="none" stroke="#2B2B2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/><line x1="100.0" y1="127.0" x2="100.0" y2="131.0" stroke="#2B2B2B" stroke-width="3.0" stroke-linecap="round"/></svg></div>
+    <div class="buddy" aria-hidden="true"><svg viewBox="14 16 172 172"><path d="M40,82 Q45.0,56.0 58,30 Q76.0,46.0 86,62 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/><path d="M52.8,69.0 L59.5,42.6 L70.7,54.0 Z" fill="#CFC3EC" stroke="#CFC3EC" stroke-width="4" stroke-linejoin="round"/><path d="M114,62 Q124.0,46.0 142,30 Q155.0,56.0 160,82 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/><path d="M129.3,54.0 L140.5,42.6 L147.2,69.0 Z" fill="#CFC3EC" stroke="#CFC3EC" stroke-width="4" stroke-linejoin="round"/><ellipse cx="100.0" cy="112.0" rx="56.0" ry="48.0" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="155.7" cy="116.8" r="15.0" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="150.4" cy="132.8" r="16.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="139.1" cy="146.4" r="13.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="123.0" cy="155.8" r="15.9" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="104.2" cy="159.9" r="15.3" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="84.8" cy="158.2" r="13.7" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="67.3" cy="151.0" r="16.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="53.7" cy="139.0" r="14.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="45.7" cy="123.8" r="14.3" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="44.3" cy="107.2" r="16.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="49.6" cy="91.2" r="13.7" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="60.9" cy="77.6" r="15.2" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="77.0" cy="68.2" r="15.9" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="95.8" cy="64.1" r="13.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="115.2" cy="65.8" r="16.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="132.7" cy="73.0" r="15.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="146.3" cy="85.0" r="13.8" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="154.3" cy="100.2" r="16.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><ellipse cx="100.0" cy="112.0" rx="56.0" ry="48.0" fill="#FFFFFF"/><circle cx="155.7" cy="116.8" r="15.0" fill="#FFFFFF"/><circle cx="150.4" cy="132.8" r="16.1" fill="#FFFFFF"/><circle cx="139.1" cy="146.4" r="13.5" fill="#FFFFFF"/><circle cx="123.0" cy="155.8" r="15.9" fill="#FFFFFF"/><circle cx="104.2" cy="159.9" r="15.3" fill="#FFFFFF"/><circle cx="84.8" cy="158.2" r="13.7" fill="#FFFFFF"/><circle cx="67.3" cy="151.0" r="16.4" fill="#FFFFFF"/><circle cx="53.7" cy="139.0" r="14.4" fill="#FFFFFF"/><circle cx="45.7" cy="123.8" r="14.3" fill="#FFFFFF"/><circle cx="44.3" cy="107.2" r="16.4" fill="#FFFFFF"/><circle cx="49.6" cy="91.2" r="13.7" fill="#FFFFFF"/><circle cx="60.9" cy="77.6" r="15.2" fill="#FFFFFF"/><circle cx="77.0" cy="68.2" r="15.9" fill="#FFFFFF"/><circle cx="95.8" cy="64.1" r="13.5" fill="#FFFFFF"/><circle cx="115.2" cy="65.8" r="16.1" fill="#FFFFFF"/><circle cx="132.7" cy="73.0" r="15.1" fill="#FFFFFF"/><circle cx="146.3" cy="85.0" r="13.8" fill="#FFFFFF"/><circle cx="154.3" cy="100.2" r="16.5" fill="#FFFFFF"/><ellipse cx="78.0" cy="108.0" rx="7.5" ry="9.0" fill="#2B2B2B"/><circle cx="80.6" cy="104.8" r="2.8" fill="#FFFFFF"/><ellipse cx="72.0" cy="123.0" rx="7.0" ry="4.5" fill="#CFC3EC" opacity="0.9"/><ellipse cx="122.0" cy="108.0" rx="7.5" ry="9.0" fill="#2B2B2B"/><circle cx="124.6" cy="104.8" r="2.8" fill="#FFFFFF"/><ellipse cx="128.0" cy="123.0" rx="7.0" ry="4.5" fill="#CFC3EC" opacity="0.9"/><path d="M93.0,120.0 Q100.0,116.0 107.0,120.0 Q105.0,127.0 100.0,128.0 Q95.0,127.0 93.0,120.0 Z" fill="#2B2B2B"/><path d="M95.0,133.0 Q95.0,144.0 100.0,144.0 Q105.0,144.0 105.0,133.0 Z" fill="#E9A8B8" stroke="#2B2B2B" stroke-width="2.4" stroke-linejoin="round"/><path d="M89.0,130.0 Q94.0,136.0 100.0,130.0 Q106.0,136.0 111.0,130.0" fill="none" stroke="#2B2B2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/><line x1="100.0" y1="127.0" x2="100.0" y2="131.0" stroke="#2B2B2B" stroke-width="3.0" stroke-linecap="round"/></svg></div>
     <div class="hero-text">
       <h1 id="hello">Your job search</h1>
       <div class="bubble" id="buddySays"></div>
@@ -168,11 +168,22 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
   const thanks = SETTINGS.thankYouNotes !== false;
   const now = new Date();
   const DAY = 86400000;
-  const $ = (id) => document.getElementById(id);
-  const esc = (v) => String(v == null ? "" : v).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const safeUrl = (u) => /^https?:\/\//i.test(String(u || "")) ? esc(u) : "";
-  const day = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
-  const when = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(String(s || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]) : day(s); };
+  const byId = (id) => document.getElementById(id);
+  // Turns any text into safe page text.
+  const esc = (v) => { const box = document.createElement("div"); box.textContent = String(v == null ? "" : v); return box.innerHTML; };
+  // Keeps only ordinary web links with no quotes, brackets or spaces.
+  const safeUrl = (u) => {
+    const text = String(u || "");
+    if (['"', "'", "<", ">", " "].some((ch) => text.includes(ch))) return "";
+    try { const p = new URL(text).protocol; return p === "http:" || p === "https:" ? text : ""; } catch (e) { return ""; }
+  };
+  // Reads "YYYY-MM-DD" and "YYYY-MM-DDTHH:MM" dates as local time.
+  const nums = (parts) => parts.map(Number);
+  const okNums = (list) => list.every((n) => Number.isInteger(n));
+  const day = (s) => { const t = String(s || ""); if (t.length < 10) return null;
+    const [y, mo, d] = nums(t.slice(0, 10).split("-")); return okNums([y, mo, d]) ? new Date(y, mo - 1, d) : null; };
+  const when = (s) => { const t = String(s || ""); const base = day(t); if (!base || t.charAt(10) !== "T") return base;
+    const [h, mi] = nums(t.slice(11, 16).split(":")); return okNums([h, mi]) ? new Date(base.getFullYear(), base.getMonth(), base.getDate(), h, mi) : base; };
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const fmt = (d) => d ? d.toLocaleDateString(undefined, { month: "short", day: "numeric" }) : "";
   const fmtT = (d) => d ? d.toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "";
@@ -189,13 +200,13 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
 
   // Hello and stats
   const name = String(SETTINGS.name || "").trim();
-  $("hello").textContent = name ? "Hey " + name + ", here's your search" : "Here's your job search";
+  byId("hello").textContent = name ? "Hey " + name + ", here's your search" : "Here's your job search";
   const interviewingNow = apps.filter((a) => stageOf(a) === "Interviewing").length;
   const responses = applied.filter((a) => ["Interviewing", "Offer"].includes(stageOf(a)) || (a.interviews || []).length).length;
   const stats = [
     ["Applied", applied.length], ["Interviews", allIv.length], ["In progress", interviewingNow], ["Offers", offers.length]
   ];
-  $("stats").innerHTML = stats.map(([l, n]) => '<div class="stat"><div class="num" data-n="' + n + '">0</div><div class="lbl">' + l + "</div></div>").join("");
+  byId("stats").innerHTML = stats.map(([l, n]) => '<div class="stat"><div class="num" data-n="' + n + '">0</div><div class="lbl">' + l + "</div></div>").join("");
 
   // This week
   const ws = weekStart(today);
@@ -204,13 +215,13 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
     weeks.push({ s, n: applied.filter((a) => { const d = day(a.dateApplied); return d && d >= s && d < e; }).length }); }
   const thisWeek = weeks[weeks.length - 1].n;
   const pct = Math.min(1, thisWeek / goal);
-  $("ringText").textContent = thisWeek + "/" + goal;
-  $("goalNote").textContent = "goal: " + goal + " applications";
+  byId("ringText").textContent = thisWeek + "/" + goal;
+  byId("goalNote").textContent = "goal: " + goal + " applications";
   const maxN = Math.max(goal, ...weeks.map((w) => w.n), 1);
-  $("weeks").innerHTML = weeks.map((w, i) => '<div class="wk"><div class="bar' + (w.n >= goal ? " hit" : "") + '" data-h="' + Math.round(48 * w.n / maxN) + '" style="height:4px" title="' + w.n + ' applied"></div>' + (i === weeks.length - 1 ? "now" : esc(fmt(w.s))) + "</div>").join("");
+  byId("weeks").innerHTML = weeks.map((w, i) => '<div class="wk"><div class="bar' + (w.n >= goal ? " hit" : "") + '" data-h="' + Math.round(48 * w.n / maxN) + '" style="height:4px" title="' + w.n + ' applied"></div>' + (i === weeks.length - 1 ? "now" : esc(fmt(w.s))) + "</div>").join("");
   let streak = 0;
   for (let i = weeks.length - 1; i >= 0; i--) { if (weeks[i].n >= goal) streak++; else if (i === weeks.length - 1) continue; else break; }
-  $("streak").innerHTML = streak > 0 ? "Goal streak: <b>" + streak + " week" + (streak > 1 ? "s" : "") + "</b>. Keep it rolling!" :
+  byId("streak").innerHTML = streak > 0 ? "Goal streak: <b>" + streak + " week" + (streak > 1 ? "s" : "") + "</b>. Keep it rolling!" :
     (thisWeek >= goal ? "Goal hit this week!" : "<b>" + (goal - thisWeek) + "</b> more to hit this week's goal.");
 
   // Up next
@@ -230,14 +241,14 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
   const toReach = people.filter((p) => pstat(p) === "To reach out");
   if (toReach.length) todo.push({ rank: 5, tag: ["t-soon", "Reach out"], text: toReach.length + (toReach.length > 1 ? " people are" : " person is") + " waiting for your note. Ask Claude for a draft." });
   todo.sort((p, q) => p.rank - q.rank);
-  $("todoCount").textContent = todo.length ? todo.length + " thing" + (todo.length > 1 ? "s" : "") : "";
-  $("todo").innerHTML = todo.length ? todo.slice(0, 8).map((t) => '<li><span class="tag ' + t.tag[0] + '">' + t.tag[1] + "</span><span>" + esc(t.text) + "</span></li>").join("") :
+  byId("todoCount").textContent = todo.length ? todo.length + " thing" + (todo.length > 1 ? "s" : "") : "";
+  byId("todo").innerHTML = todo.length ? todo.slice(0, 8).map((t) => '<li><span class="tag ' + t.tag[0] + '">' + t.tag[1] + "</span><span>" + esc(t.text) + "</span></li>").join("") :
     '<li class="empty">Nothing due. Nice and tidy.</li>';
 
   // Pipeline
   const counts = {}; STAGES.forEach((s) => counts[s] = apps.filter((a) => stageOf(a) === s).length);
-  $("funnel").innerHTML = STAGES.slice(0, 4).map((s) => '<div class="fstep' + (counts[s] ? " active" : "") + '"><b>' + counts[s] + "</b>" + s + "</div>").join("");
-  $("pipeNote").textContent = applied.length ? responses + " of " + applied.length + " got a response" : "";
+  byId("funnel").innerHTML = STAGES.slice(0, 4).map((s) => '<div class="fstep' + (counts[s] ? " active" : "") + '"><b>' + counts[s] + "</b>" + s + "</div>").join("");
+  byId("pipeNote").textContent = applied.length ? responses + " of " + applied.length + " got a response" : "";
   const card = (a, i) => {
     const fit = a.fit === "" || a.fit == null ? null : Number(a.fit);
     const fitTag = fit == null || isNaN(fit) ? "" : '<span class="tag ' + (fit >= 80 ? "fit-hi" : fit >= 60 ? "fit-mid" : "fit-lo") + '">Fit ' + fit + "</span>";
@@ -248,24 +259,24 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
       '<div class="ro">' + esc(a.role) + link + "</div>" +
       '<div class="meta">' + fitTag + (d ? '<span class="tag t-soon">Applied ' + esc(fmt(d)) + "</span>" : "") + fu + "</div></div>";
   };
-  $("board").innerHTML = STAGES.slice(0, 4).map((s) => {
+  byId("board").innerHTML = STAGES.slice(0, 4).map((s) => {
     const list = apps.filter((a) => stageOf(a) === s);
     return '<div class="col"><h3>' + s + " · " + list.length + "</h3>" + (list.length ? list.map(card).join("") : '<div class="empty">Nothing here yet</div>') + "</div>";
   }).join("");
   const closed = apps.filter((a) => stageOf(a) === "Closed");
-  if (closed.length) { $("closedSum").textContent = "Closed (" + closed.length + "): every no gets you closer to a yes"; $("closedList").innerHTML = closed.map(card).join(""); }
-  else $("closedWrap").style.display = "none";
+  if (closed.length) { byId("closedSum").textContent = "Closed (" + closed.length + "): every no gets you closer to a yes"; byId("closedList").innerHTML = closed.map(card).join(""); }
+  else byId("closedWrap").style.display = "none";
 
   // Your people
-  if (!people.length) $("peopleWrap").style.display = "none";
+  if (!people.length) byId("peopleWrap").style.display = "none";
   else {
     const pc = {}; PSTAT.forEach((s) => pc[s] = people.filter((p) => pstat(p) === s).length);
     const reached = people.length - pc["To reach out"];
-    $("peopleNote").textContent = reached + " of " + people.length + " reached";
-    $("peopleFunnel").innerHTML = PSTAT.slice(0, 4).map((s) => '<div class="fstep' + (pc[s] ? " active" : "") + '"><b>' + pc[s] + "</b>" + s + "</div>").join("");
+    byId("peopleNote").textContent = reached + " of " + people.length + " reached";
+    byId("peopleFunnel").innerHTML = PSTAT.slice(0, 4).map((s) => '<div class="fstep' + (pc[s] ? " active" : "") + '"><b>' + pc[s] + "</b>" + s + "</div>").join("");
     const order = { "Meeting set": 0, "Replied": 1, "Sent": 2, "To reach out": 3, "Closed": 4 };
     const tagFor = { "To reach out": "t-soon", "Sent": "t-ok", "Replied": "fit-mid", "Meeting set": "fit-hi", "Closed": "fit-lo" };
-    $("people").innerHTML = people.slice().sort((p, q) => order[pstat(p)] - order[pstat(q)]).map((p, i) => {
+    byId("people").innerHTML = people.slice().sort((p, q) => order[pstat(p)] - order[pstat(q)]).map((p, i) => {
       const f = day(p.nextFollowUp);
       const fu = f && pstat(p) === "Sent" ? '<span class="tag ' + (f <= today ? "t-due" : "t-ok") + '">Nudge ' + esc(fmt(f)) + "</span>" : "";
       const link = safeUrl(p.link) ? ' <a href="' + safeUrl(p.link) + '" target="_blank" rel="noopener noreferrer">profile</a>' : "";
@@ -287,8 +298,8 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
     ["💌", "3 thank-you notes", thanksSent >= 3], ["🏆", "First offer", offers.length >= 1]
   ].filter((b) => thanks || b[1] !== "3 thank-you notes");
   const got = B.filter((b) => b[2]).length;
-  $("badgeNote").textContent = got + " of " + B.length;
-  $("badges").innerHTML = B.map((b) => '<div class="badge' + (b[2] ? " got" : "") + '"><span class="ic">' + b[0] + "</span>" + b[1] + "</div>").join("");
+  byId("badgeNote").textContent = got + " of " + B.length;
+  byId("badges").innerHTML = B.map((b) => '<div class="badge' + (b[2] ? " got" : "") + '"><span class="ic">' + b[0] + "</span>" + b[1] + "</div>").join("");
 
   // What Buddy says
   let say;
@@ -302,13 +313,13 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
   else if (interviewingNow) say = "You've got interviews going. Want practice? Ask Claude to prep you.";
   else if (applied.length) say = (goal - thisWeek) + " more application" + (goal - thisWeek > 1 ? "s" : "") + " to hit this week's goal. You've got this.";
   else say = "Some great jobs saved. Ready to send the first one?";
-  $("buddySays").textContent = say;
-  if (SEED.updatedAt) $("updated").textContent = "Last updated " + new Date(SEED.updatedAt).toLocaleString();
+  byId("buddySays").textContent = say;
+  if (SEED.updatedAt) byId("updated").textContent = "Last updated " + new Date(SEED.updatedAt).toLocaleString();
 
   // Motion
   const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   requestAnimationFrame(() => {
-    $("ringFill").setAttribute("stroke-dashoffset", String(263.9 * (1 - pct)));
+    byId("ringFill").setAttribute("stroke-dashoffset", String(263.9 * (1 - pct)));
     document.querySelectorAll(".wk .bar").forEach((b) => b.style.height = Math.max(4, +b.dataset.h) + "px");
   });
   document.querySelectorAll(".stat .num").forEach((el) => {
@@ -318,7 +329,7 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
   });
   if (offers.length && !reduce) confetti();
   function confetti() {
-    const c = $("confetti"), x = c.getContext("2d"); if (!x) return;
+    const c = byId("confetti"), x = c.getContext("2d"); if (!x) return;
     c.width = innerWidth; c.height = innerHeight;
     const cols = ["#2E5E4E", "#CFC3EC", "#ECE6F7", "#FFFFFF", "#7FA89A"];
     const ps = Array.from({ length: 140 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, r: 4 + Math.random() * 5,
