@@ -1,5 +1,3 @@
-<p align="center"><img src="assets/buddy-readme-banner.png" alt="Buddy, a little white Pomeranian, the Bounce Back Buddy mascot" width="100%"></p>
-
 # Bounce Back Buddy
 
 Just lost your job? That's a lot, and you don't have to do the next part alone. Bounce Back Buddy is a free Claude plugin that helps you move fast without losing your voice or your honesty: a quick career interview, tailored resumes and cover letters you can export as PDFs, a fit score for every job, interview prep, networking help and a tracker that keeps it all straight.
