@@ -135,9 +135,9 @@ Add one line on how check-ins work: each new chat starts with where they left of
 
 ## Saving the Career profile
 
-Save it to the project for them, so they never have to download and re-upload anything. Every Bounce Back Buddy skill does it this way:
+Save it to the project for them, so they never have to save and re-add anything. Every Bounce Back Buddy skill does it this way:
 
 1. **Ask once.** The first time, ask in one line: "Want me to save your Career profile to this project's files for you?" On a yes, note "Save Career profile to project: yes" under "Preferences".
 2. **Then just do it.** Save it to the project's files as "Career profile", replacing the old one, whenever something worth keeping changes. Tell them in one line that it's saved.
-3. **If saving doesn't work,** or they'd rather do it themselves, give them the file named "Career profile" with the steps from "Saving the Career profile to the project" in `references/project-setup.md`: download it, open the project, delete the old Career profile from the project knowledge on the right, then click **+** there and upload this one. In that case, batch changes and hand over the file once, at the end of the chat.
+3. **If saving doesn't work,** or they'd rather do it themselves, give them the file named "Career profile" with the steps from "Saving the Career profile to the project" in references/project-setup.md: save it to their computer, open the project, delete the old Career profile from the project knowledge on the right, then click **+** there and upload this one. In that case, batch changes and hand over the file once, at the end of the chat.
 4. **Not in a project?** Give them the file and remind them to attach it at the start of each new Bounce Back Buddy chat.

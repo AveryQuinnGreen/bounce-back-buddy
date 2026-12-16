@@ -25,7 +25,7 @@ Revenue leader who builds AI-enabled sales and marketing teams that grow pipelin
 **Director of Revenue Operations, Cobalt Ridge Consulting** | **Jan 2025 – Present**
 
 - Led revenue operations, business development, go-to-market strategy, and enablement as chief of staff to the VP of Revenue, helping drive 85% revenue growth in one year.
-- Owned a $3M budget across marketing, revenue operations, and partnerships, led the full team of account executives and BDRs, and designed their compensation plans.
+- Owned a 3 million dollar budget across marketing, revenue operations, and partnerships, led the full team of account executives and BDRs, and designed their compensation plans.
 - Built outbound from zero, growing a BDR team from 0 to 4 and booking 25+ meetings per quarter.
 - Built an AI-enabled revenue team: launched an AI-powered BDR tool, and trained sellers and marketers to use ChatGPT, Claude, and Copilot daily.
 - Built GTM systems in HubSpot and Salesforce (routing, scoring, lifecycle, attribution, integrations) and cut tool spend by consolidating onto AI.

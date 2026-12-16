@@ -16,7 +16,7 @@ To help with your job search, Buddy reads what you choose to share in your Claud
 
 ## Where it's kept
 
-Everything stays in your own Claude account: your Claude Project's files, your Claude Docs and the pages Claude shows you, like the job tracker. You can edit or delete any of it there at any time. If you download a file, like a calendar file, it's yours to keep or delete.
+Everything stays in your own Claude account: your Claude Project's files, your Claude Docs and the pages Claude shows you, like the job tracker. You can edit or delete any of it there at any time. If you save a file to your computer, like a calendar file, it's yours to keep or delete.
 
 ## What it doesn't do
 
