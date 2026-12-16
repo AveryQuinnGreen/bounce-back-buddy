@@ -1,6 +1,6 @@
 ---
 name: getting-started
-description: First stop in Bounce Back Buddy. Sets up a whole job search in about 45 minutes - a Claude Project to keep it all in, targets and deal-breakers, their current resume and LinkedIn profile, voice samples, a snappy 20-minute career interview, a LinkedIn refresh built from it, a filled-in master resume and master cover letter as Claude Docs (or Word or Google Docs), the job tracker, optional mail and calendar connecting, job search hours, a layoff to-do list and the Career profile - then points them to networking before job hunting. Use when someone just lost their job or is starting a job search, says "get started", "set me up" or "where do I begin", is new to Bounce Back Buddy, or asks for help with a job search and there is no Career profile in the project's files yet.
+description: First stop in Bounce Back Buddy. Sets up a whole job search - a Claude Project to keep it all in, targets and deal-breakers, their current resume and LinkedIn profile, voice samples, a snappy career interview, a LinkedIn refresh built from it, a filled-in master resume and master cover letter as Claude Docs (or Word or Google Docs), the job tracker, optional mail and calendar connecting, job search hours, a layoff to-do list and the Career profile - then points them to networking before job hunting. Use when someone just lost their job or is starting a job search, says "get started", "set me up" or "where do I begin", is new to Bounce Back Buddy, or asks for help with a job search and there is no Career profile in the project's files yet.
 license: MIT
 ---
 
@@ -34,7 +34,7 @@ Getting started works from any chat, but the setup and the career interview belo
 
 Open with something like this, in your own words:
 
-> Hey, I'm your Bounce Back Buddy. Losing a job is a lot, and you don't have to figure out the next one alone. In about 45 minutes we'll get you fully set up: what you're aiming for, a quick 20-minute interview about your career, a fresh LinkedIn, a master resume and cover letter, and a tracker that keeps score. You can pause any time. Ready?
+> Hey, I'm your Bounce Back Buddy. Losing a job is a lot, and you don't have to figure out the next one alone. Let's get you fully set up: what you're aiming for, a quick interview about your career, a fresh LinkedIn, a master resume and cover letter, and a tracker that keeps score. You can pause any time. Ready?
 
 Then recommend voice mode for the career interview, clearly and in its own short line, for example: "One tip: I really recommend doing the interview in voice mode. Tap the voice button and just talk. It's faster than typing, and your stories come out in your own words." If their app has no voice button, typing works fine too.
 
@@ -76,7 +76,7 @@ If they have nothing to share, ask them to describe a recent win out loud, the w
 
 ## Step 5: The career interview
 
-Before you start, recommend voice mode once more in one line: "This part works best out loud. Tap the voice button if you can." Then run the career interview skill: about 20 questions in about 20 minutes, focused on their last three roles. Hand it what you read in step 3, so it confirms the facts it already has in a quick line instead of asking for them, and spends the time on wins, numbers and stories. Everything after this step is built from it, which is why it comes first. When it's done, come back here for step 6. If they pause it, save their progress and tell them to say "pick up my interview" when they're back; the rest of setup continues after it.
+Before you start, recommend voice mode once more in one line: "This part works best out loud. Tap the voice button if you can." Then run the career interview skill: about 20 questions, focused on their last three roles. Hand it what you read in step 3, so it confirms the facts it already has in a quick line instead of asking for them, and spends the time on wins, numbers and stories. Everything after this step is built from it, which is why it comes first. When it's done, come back here for step 6. If they pause it, save their progress and tell them to say "pick up my interview" when they're back; the rest of setup continues after it.
 
 ## Step 6: LinkedIn refresh
 

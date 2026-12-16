@@ -10,7 +10,7 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 
 | Skill | What it does |
 | :- | :- |
-| **Getting started** | About 45 minutes, all in: what you're aiming for, your current resume and LinkedIn profile, your voice, the career interview, a LinkedIn refresh, a master resume and master cover letter filled in from your story, your tracker and reminders, plus an optional layoff to-do list for the deadlines people often miss. |
+| **Getting started** | Gets you fully set up, at your own pace: what you're aiming for, your current resume and LinkedIn profile, your voice, the career interview, a LinkedIn refresh, a master resume and master cover letter filled in from your story, your tracker and reminders, plus an optional layoff to-do list for the deadlines people often miss. |
 | **Career interview** | About 20 quick questions, one at a time, on your last three roles and the wins worth bragging about. Builds your Career profile and story bank. We recommend doing it in voice mode: it's faster and you'll sound more like you. Pause any time. |
 | **Networking** | Do this before you apply. Two pieces: first, the people already in your network worth reconnecting with now (senior people, connections posting that they're hiring, recruiters and your champions), then who to approach at the companies you want. Buddy posts ready-made LinkedIn search links in the chat; you open them and upload screenshots, so there's no guessing. Skips the company that just let you go and leans on the jobs before it. Picks the 10 to 15 people to contact first, adds them to your tracker, drafts warm notes in your voice and finds events in your field. |
 | **Job review** | Paste a job and get a fit score out of 100, with gaps named and a clear call: apply, apply if you can cover the gaps honestly, or skip. |
@@ -25,7 +25,6 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 - A Claude account with plugins and Projects.
 - Optional: connect your mail and calendar to Claude. With mail, Buddy spots recruiter replies and interview invites and offers to log them. With your calendar, it sees interviews coming and can add your reminders and job search hours (only after you say OK). Without them, everything else still works, and Buddy gives you a calendar file to import instead.
 - Nothing else. Your resumes and cover letters are made as Claude Docs, right inside Claude, and you export them to PDF or Word. If your workplace admin has turned Claude Docs off, Buddy makes Word or Google Docs files instead.
-- About 45 minutes for your first session.
 
 ## Install it (no terminal needed)
 
