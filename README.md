@@ -79,6 +79,8 @@ Bounce Back Buddy is only skills: plain Markdown instructions and templates. It 
 - Networking uses LinkedIn search links that you open yourself, and the screenshots or text you share back. Nothing logs in to, scrapes or messages anyone on LinkedIn. If you ask, it can use ordinary web search to look up the current company and title for up to 10 people you pick, and keeps nothing else.
 - Claude's own handling of your chats follows Anthropic's privacy policy and your account settings.
 
+Read the full [Privacy](PRIVACY.md) policy.
+
 ## Feedback
 
 Found something confusing, or got the job? Open an issue in this repository. We'd love to hear how it went.
