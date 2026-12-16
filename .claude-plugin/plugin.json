@@ -1,0 +1,22 @@
+{
+  "name": "bounce-back-buddy",
+  "displayName": "Bounce Back Buddy",
+  "version": "1.0.0",
+  "description": "A warm, fast job search buddy for people who just lost a job. Builds your career profile and a master resume, tailors honest resumes and cover letters as Claude Docs, scores job fit, preps you for interviews, finds people to reach out to and checks in to keep you on track. You review and send everything yourself.",
+  "author": {
+    "name": "Avery Green",
+    "url": "https://github.com/AveryQuinnGreen"
+  },
+  "homepage": "https://github.com/AveryQuinnGreen/bounce-back-buddy",
+  "repository": "https://github.com/AveryQuinnGreen/bounce-back-buddy",
+  "license": "MIT",
+  "keywords": [
+    "job search",
+    "resume",
+    "cover letter",
+    "interview prep",
+    "networking",
+    "career",
+    "layoff"
+  ]
+}
