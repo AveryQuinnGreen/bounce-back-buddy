@@ -1,3 +1,8 @@
+# Job tracker page
+
+This is the Bounce Back Buddy tracker: one self-contained HTML page, with no outside scripts, fonts or tracking. To show it, make an HTML artifact from the code below, changing only the two values the job tracker skill names (`SETTINGS` and `SEED`). Keep everything else exactly as it is.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -327,3 +332,4 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
 </script>
 </body>
 </html>
+```

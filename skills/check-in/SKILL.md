@@ -66,7 +66,7 @@ Use the tracker's dates and the Progress log for the last 7 days:
 Offer this after setup, after a wrap-up with new dates, or when they ask. Follow `references/mail-and-calendar.md`:
 
 - **Calendar connected:** show the list of reminders you'd add (interviews, thank-you notes, follow-ups, nudges, job search hours) and add them on their OK, each with an alert.
-- **Not connected:** make a calendar file with `${CLAUDE_SKILL_DIR}/scripts/make_ics.py` and give them the import steps. If you can't run code here, list the dates and times in the chat instead so they can add them by hand.
+- **Not connected:** make a calendar file as `references/calendar-file.md` describes and give them the import steps. If you can't run code here, list the dates and times in the chat instead so they can add them by hand.
 
 Every reminder comes with an alert built in: 1 hour before an interview, a ping about 2 hours after it for the thank-you note, 9 AM on the day of a follow-up or nudge, and 10 minutes before job search time. Job search hours repeat weekly for 6 months, a typical job search, then stop.
 

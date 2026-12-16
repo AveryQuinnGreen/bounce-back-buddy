@@ -51,18 +51,17 @@ The order that works best: get started, then networking ("Who should I reach out
 Most of Bounce Back Buddy works in any Claude chat. A few extras need more:
 
 - **Mail and calendar features** need those apps connected to Claude. Buddy only reads them, unless you ask it to add a reminder.
-- **Calendar file:** made with a small script, so it needs Claude's code tool (on by default for most people). Every event has an alert built in: an hour before interviews, 9 AM on follow-up days and 10 minutes before job search time. Job search time repeats every week for 6 months, a typical search, then stops. Outlook and Apple Calendar keep these alerts. Google Calendar may use your own default notifications instead.
+- **Calendar file:** works best with Claude's code tool on (it is by default for most people); without it, Buddy lists the dates for you to add. Every event has an alert built in: an hour before interviews, 9 AM on follow-up days and 10 minutes before job search time. Job search time repeats every week for 6 months, a typical search, then stops. Outlook and Apple Calendar keep these alerts. Google Calendar may use your own default notifications instead.
 - **Morning recap** is an optional extra that uses Claude's scheduled tasks, which need a paid plan and aren't in every Claude app. If you don't have them, the check-in at the start of each chat does the same job.
 - **Looking up current jobs and finding events** use Claude's web search.
 
 ## What it runs, sends and fetches
 
-Bounce Back Buddy is skills and plain instructions, plus two small, readable Python scripts that use only Python's standard library and make no network calls:
+Bounce Back Buddy is only skills: plain Markdown instructions and templates. It ships no scripts or programs.
 
-- `skills/networking/scripts/search_links.py` builds LinkedIn search links for Buddy to post in the chat. It doesn't open them; you do, while signed in to LinkedIn.
-- `skills/check-in/scripts/make_ics.py` turns your tracker data into a calendar file (.ics) you can import.
-
-The job tracker is a single HTML page with no outside scripts, fonts or tracking. The plugin has no servers of its own, adds no connectors and sends your data nowhere. When you've turned them on in Claude, it uses Claude's own web search (company research, events, current jobs for people you pick) and the mail and calendar connectors you choose to connect.
+- Networking gives you ready-made LinkedIn search links to open yourself, while signed in to LinkedIn. Buddy never opens them.
+- The calendar file is built by Claude from your tracker data, using Claude's own code tool when it's on. No code runs on your computer.
+- The job tracker is a single HTML page that Claude shows you, with no outside scripts, fonts or tracking. The plugin has no servers of its own, adds no connectors and sends your data nowhere. When you've turned them on in Claude, it uses Claude's own web search (company research, events, current jobs for people you pick) and the mail and calendar connectors you choose to connect.
 
 ## How it keeps you honest
 

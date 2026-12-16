@@ -1,8 +1,7 @@
 {
   "name": "bounce-back-buddy",
   "owner": {
-    "name": "Avery Green",
-    "url": "https://github.com/AveryQuinnGreen"
+    "name": "Avery Green"
   },
   "metadata": {
     "description": "Bounce Back Buddy, a warm and fast Claude plugin for people who just lost a job.",

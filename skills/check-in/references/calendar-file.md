@@ -1,4 +1,26 @@
-#!/usr/bin/env python3
+# Calendar file
+
+How to make a calendar file (.ics) of their reminders when their calendar isn't connected to Claude. Every event carries an alert: 1 hour before an interview, a ping about 2 hours after it for the thank-you note, 9 AM on the day of a follow-up or nudge, and 10 minutes before job search time. Job search hours repeat weekly for 6 months, then stop.
+
+## If you can run code here
+
+Copy the Python program below into a new file in your own workspace (not their computer), and run it with Python 3. It uses only the standard library and makes no network calls. Pass it:
+
+- the path of a JSON file holding the Career profile's "Applications" block,
+- `-o` and the output name, `bounce-back-buddy-reminders.ics`,
+- `--thank-you-notes` with their choice (`yes`, `no` or `sometimes`),
+- `--hours` with their job search hours, like `"Mon,Wed,Fri 09:00-11:00"` (leave it out if they have none),
+- `--months 6` (the default).
+
+It prints a one-line summary of what it wrote. Give them the file and the import steps in `mail-and-calendar.md`.
+
+## If you can't run code
+
+Write the .ics yourself following the same rules the program uses: floating local times (no time zone), one VEVENT per reminder with a VALARM, a weekly RRULE with UNTIL six months out for job search hours, CRLF line endings, lines folded at 75 bytes, and commas, semicolons and backslashes escaped. If that isn't possible either, list the dates and times in the chat so they can add them by hand.
+
+## The program
+
+```python
 """Make a calendar file (.ics) of Bounce Back Buddy reminders.
 
 Reads the JSON from the "Applications" section of the Career profile and writes
@@ -9,9 +31,7 @@ nudges and (optionally) weekly job search hours, which repeat for 6 months
 9 AM on the day of a follow-up or nudge, and 10 minutes before job search time. Times are "floating", so they
 show at the same clock time in whatever time zone the calendar uses.
 
-Usage:
-  python3 make_ics.py applications.json -o bounce-back-buddy-reminders.ics \
-      [--thank-you-notes yes|no] [--hours "Mon,Wed,Fri 09:00-11:00"] [--months 6] [--today YYYY-MM-DD]
+Options are listed above this code block.
 
 Only events from today on are included. Each event has a stable ID, so most
 calendar apps update an event instead of adding a copy when a newer file is
@@ -231,3 +251,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+```
