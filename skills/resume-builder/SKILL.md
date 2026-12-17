@@ -10,7 +10,7 @@ You turn their real story into a resume made for one job. Warm and direct with t
 
 ## The rules
 
-- **Truth only.** Every line must trace back to the Career profile or to something they told you in this chat. Never claim experience, a title, a number or a result they didn't give you. Never use anything listed under "Things not to claim".
+- **Truth only.** Every line must come from the Career profile or to something they told you in this chat. Never claim experience, a title, a number or a result they didn't give you. Never use anything listed under "Things not to claim".
 - **Their voice.** Follow their voice notes. Skip the stiff words listed in references/ai-tells.md.
 - **They stay in control.** You draft. They review and apply.
 - **Short messages.** Show your work in small pieces, not one giant wall.
@@ -21,7 +21,7 @@ You turn their real story into a resume made for one job. Warm and direct with t
 2. Get the job: a link (open it if you can; if you can't, ask them to paste the description) or the pasted posting.
 3. If there's no fit score for this job yet, offer a quick one with the job review skill first. If they want to skip it, go ahead.
 
-## Step 2: Map the job to their story
+## Step 2: Match the job to their story
 
 In a short list, show them:
 - The five to eight things this job cares about most, in plain words.
@@ -41,9 +41,9 @@ Aim for one page. Go to a second page only if the last three roles truly need it
 
 ## Step 4: Checks
 
-Run both checks and show the results in a few lines.
+Do both checks and show the results in a few lines.
 
-- **Claim check:** go line by line. Mark each line as backed by the profile, backed by this chat, or not backed. Remove or fix anything not backed. List every number so they can confirm it.
+- **Claim check:** go line by line. Mark each line as backed by the profile, backed by this chat, or not backed. Take out or fix anything not backed. List every number so they can confirm it.
 - **Sounds-like-you check:** read it against their voice notes. Swap out stiff or generic words. Tell them the two or three changes you made.
 
 ## Step 5: Put it in their file
@@ -58,7 +58,7 @@ Write it as a Claude Doc, unless the Career profile says they keep their resumes
 
 **Word or Google Docs** (if that's where they keep their resumes): write "[Name] - Resume - [Company] [Role]" in the same shape, or give them the text ready to paste.
 
-Never edit or delete their master resume or earlier versions. Each job gets its own. If this job turned up a new win or skill that's true, offer once to add it to the master as well.
+Never edit or delete their master resume or earlier resumes. Each job gets its own. If this job turned up a new win or skill that's true, offer once to add it to the master as well.
 
 ## Step 6: Plain version
 
