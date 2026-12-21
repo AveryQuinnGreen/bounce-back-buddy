@@ -33,10 +33,10 @@ Never invite anyone, never accept or decline an invite, and never change or dele
 
 ## No calendar connected: the calendar file
 
-Make the file:
+Make the file with the script:
 
 1. Save the JSON from the "Applications" section to a file.
-2. Make the calendar file as `calendar-file.md` describes, using their thank-you note choice and job search hours from "Preferences". The hours repeat for 6 months and then stop; the file's event says the end date.
+2. Run `python3 ${CLAUDE_SKILL_DIR}/scripts/make_ics.py applications.json -o bounce-back-buddy-reminders.ics --thank-you-notes yes --hours "Mon,Wed,Fri 09:00-11:00"`, using their thank-you note choice and job search hours from "Preferences" (leave out `--hours` if they have none). The hours repeat for 6 months and then stop; the file's event says the end date.
 3. Give them the file and the import steps below.
 
 Every event in the file has its alert built in. Only upcoming dates are included, and each event keeps the same ID, so importing a newer file usually updates events rather than copying them. If they see doubles, they can delete the old ones.

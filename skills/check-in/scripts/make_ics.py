@@ -1,26 +1,4 @@
-# Calendar file
-
-How to make a calendar file (.ics) of their reminders when their calendar isn't connected to Claude. Every event carries an alert: 1 hour before an interview, a ping about 2 hours after it for the thank-you note, 9 AM on the day of a follow-up or nudge, and 10 minutes before job search time. Job search hours repeat weekly for 6 months, then stop.
-
-## If you can run code here
-
-Copy the Python program below into your own workspace (not their computer), save the Career profile's "Applications" block next to it as applications.json, and fill in the values at the top of the program:
-
-- DATA_FILE: the name of that saved block, applications.json.
-- OUT_FILE: bounce-back-buddy-reminders.ics.
-- THANK_YOU_NOTES: their choice, yes, no or sometimes.
-- JOB_SEARCH_HOURS: their job search hours, like Mon,Wed,Fri 09:00-11:00, or empty if they have none.
-- MONTHS: 6, unless they asked for another length.
-
-It uses only the standard library, makes no network calls and prints a one-line summary of what it wrote. Give them the file and the import steps in `mail-and-calendar.md`.
-
-## If you can't run code
-
-Write the .ics yourself following the same rules the program uses: floating local times (no time zone), one VEVENT per reminder with a VALARM, a weekly RRULE with UNTIL six months out for job search hours, CRLF line endings, lines folded at 75 bytes, and commas, semicolons and backslashes escaped. If that isn't possible either, list the dates and times in the chat so they can add them by hand.
-
-## The program
-
-```python
+#!/usr/bin/env python3
 """Make a calendar file (.ics) of Bounce Back Buddy reminders.
 
 Reads the JSON from the "Applications" section of the Career profile and writes
@@ -31,25 +9,20 @@ nudges and (optionally) weekly job search hours, which repeat for 6 months
 9 AM on the day of a follow-up or nudge, and 10 minutes before job search time. Times are "floating", so they
 show at the same clock time in whatever time zone the calendar uses.
 
-The values to fill in are listed above this code block.
+Usage:
+  python3 make_ics.py applications.json -o bounce-back-buddy-reminders.ics \
+      [--thank-you-notes yes|no] [--hours "Mon,Wed,Fri 09:00-11:00"] [--months 6] [--today YYYY-MM-DD]
 
 Only events from today on are included. Each event has a stable ID, so most
 calendar apps update an event instead of adding a copy when a newer file is
 imported. Standard library only.
 """
+import argparse
 import datetime as dt
 import hashlib
 import json
 import re
 import sys
-
-# Fill these in before running.
-DATA_FILE = "applications.json"
-OUT_FILE = "bounce-back-buddy-reminders.ics"
-THANK_YOU_NOTES = "yes"  # yes, no or sometimes
-JOB_SEARCH_HOURS = ""  # like "Mon,Wed,Fri 09:00-11:00", or "" for none
-MONTHS = 6  # how many months job search hours repeat, 1 to 24
-TODAY = ""  # YYYY-MM-DD, or "" for today
 
 DAYS = {"mon": "MO", "tue": "TU", "wed": "WE", "thu": "TH", "fri": "FR", "sat": "SA", "sun": "SU"}
 MORNING_HOUR = 9  # the morning-of ping for follow-ups and nudges
@@ -142,7 +115,7 @@ def parse_hours(spec):
     """'Mon,Wed,Fri 09:00-11:00; Sat 10:00-12:00' -> list of (BYDAY list, start, end)."""
     blocks = []
     for part in [p.strip() for p in (spec or "").split(";") if p.strip()]:
-        m = re.fullmatch(r"([A-Za-z ,]+)\s+(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})", part)
+        m = re.match(r"^([A-Za-z ,]+)\s+(\d{1,2}):(\d{2})\s*-\s*(\d{1,2}):(\d{2})$", part)
         if not m:
             raise ValueError(f"Can't read job search hours: {part!r}. Use a form like 'Mon,Wed,Fri 09:00-11:00'.")
         days = []
@@ -167,14 +140,23 @@ def add_months(d, months):
     return min(d.replace(year=y, month=m, day=1) + dt.timedelta(days=d.day - 1), nxt - dt.timedelta(days=1))
 
 
-def main():
-    today = parse_date(TODAY) if TODAY else dt.date.today()
-    with open(DATA_FILE, encoding="utf-8") as f:
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("data", help="JSON file with the Applications block")
+    ap.add_argument("-o", "--out", default="bounce-back-buddy-reminders.ics")
+    ap.add_argument("--thank-you-notes", default="yes", choices=["yes", "no", "sometimes"])
+    ap.add_argument("--hours", default="", help="Weekly job search hours, like 'Mon,Wed,Fri 09:00-11:00'")
+    ap.add_argument("--months", type=int, default=6, help="How many months the job search hours repeat (default 6)")
+    ap.add_argument("--today", default="", help="YYYY-MM-DD (defaults to today)")
+    a = ap.parse_args(argv)
+
+    today = parse_date(a.today) if a.today else dt.date.today()
+    with open(a.data, encoding="utf-8") as f:
         data = json.load(f)
     apps = data.get("applications") or []
     people = data.get("outreach") or []
     cal = Cal(dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ"))
-    notes_on = THANK_YOU_NOTES != "no"
+    notes_on = a.thank_you_notes != "no"
     counts = {"interviews": 0, "thank-you notes": 0, "follow-ups": 0, "nudges": 0, "job search blocks": 0}
 
     for app in apps:
@@ -222,14 +204,14 @@ def main():
         counts["nudges"] += 1
 
     try:
-        blocks = parse_hours(JOB_SEARCH_HOURS)
+        blocks = parse_hours(a.hours)
     except ValueError as e:
         print(e, file=sys.stderr)
         return 2
-    if blocks and not 1 <= MONTHS <= 24:
-        print("MONTHS should be between 1 and 24.", file=sys.stderr)
+    if blocks and not 1 <= a.months <= 24:
+        print("--months should be between 1 and 24.", file=sys.stderr)
         return 2
-    last_day = add_months(today, MONTHS)
+    last_day = add_months(today, a.months)
     for days, start, end in blocks:
         first = min((today + dt.timedelta(days=(DAY_INDEX[d] - today.weekday()) % 7)) for d in days)
         s = dt.datetime.combine(first, start)
@@ -240,13 +222,12 @@ def main():
                   rrule=f"FREQ=WEEKLY;BYDAY={','.join(days)};UNTIL={last_day:%Y%m%d}T235959", alarm_minutes=10)
         counts["job search blocks"] += 1
 
-    with open(OUT_FILE, "w", encoding="utf-8", newline="") as f:
+    with open(a.out, "w", encoding="utf-8", newline="") as f:
         f.write(cal.text())
     summary = ", ".join(f"{v} {k}" for k, v in counts.items() if v)
-    print(f"Wrote {OUT_FILE}: {summary or 'nothing upcoming yet'}.")
+    print(f"Wrote {a.out}: {summary or 'nothing upcoming yet'}.")
     return 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
-```

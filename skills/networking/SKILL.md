@@ -28,7 +28,7 @@ Do this before they start applying. Most new jobs come through people they alrea
 
 This is the part that gets people hired, so it comes first.
 
-1. **Post three LinkedIn search links right in the chat**, built from `references/linkedin-searches.md`. Each one shows only their 1st connections, with current titles:
+1. **Post three LinkedIn search links right in the chat**, built from `references/linkedin-searches.md` or the script (below). Each one shows only their 1st connections, with current titles:
    - **Senior people:** directors, VPs, managing directors, heads of teams, founders and partners. Narrow it with their field when you know it.
    - **Hiring posts:** posts from their 1st connections in the past month that mention "hiring".
    - **Recruiters:** 1st connections in recruiting or talent roles.
@@ -50,6 +50,10 @@ This is the part that gets people hired, so it comes first.
    - **A 2nd connection:** ask the mutual connection for a quick intro, and draft that ask.
 3. Keep it to two or three people per company, and add the ones they keep to the tracker's `outreach` list too.
 4. If a target company is the one that just laid them off, skip it unless they ask.
+
+## Using the script
+
+If you can run code here, `python3 ${CLAUDE_SKILL_DIR}/scripts/search_links.py --field "marketing" --targets "Acme, Globex"` prints every search link for both pieces as a ready-to-post numbered list. If you can't run code, build the links from `references/linkedin-searches.md`.
 
 ## Looking up current jobs (only if they ask)
 

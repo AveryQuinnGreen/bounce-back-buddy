@@ -20,7 +20,7 @@ As Director of Revenue Operations and chief of staff to the VP of Revenue at Cob
 
 Signals came in from sellers and their call notes and reached our delivery team through a shared intake backlog and automated reminders. Once an offering took shape, marketing built the assets, we launched a campaign across every channel, and sellers were enabled before launch day.
 
-I lead across teams I don't manage. I aligned Sales, Marketing, and Delivery on priorities, managed a 3 million dollar budget, and owned forecasting and planning. When we rebuilt our CRM, I wrote the requirements and built the workflows myself.
+I lead across teams I don't manage. I aligned Sales, Marketing, and Delivery on priorities, managed a $3M budget, and owned forecasting and planning. When we rebuilt our CRM, I wrote the requirements and built the workflows myself.
 
 I also automate wherever I can, from building AI assistants for pipeline updates and CRM hygiene to rolling out Claude across our revenue team.
 
