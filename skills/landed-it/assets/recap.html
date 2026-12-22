@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Bounce Back Story</title>
+<style>
+  :root { --green: #2E5E4E; --green-deep: #1F4338; --lav: #ECE6F7; --lav-deep: #CFC3EC;
+    --base: #FAF8F5; --ink: #2B2B2B; --muted: #6B6B6B; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #1A1A1A; }
+  body { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    display: flex; align-items: center; justify-content: center; -webkit-user-select: none; user-select: none; }
+  .stage { position: relative; width: min(100vw, calc(100vh * 9 / 16)); height: min(100vh, calc(100vw * 16 / 9));
+    max-width: 480px; max-height: 853px; overflow: hidden; border-radius: 22px; cursor: pointer; }
+  .bars { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; gap: 4px; z-index: 5; }
+  .bars span { flex: 1; height: 4px; border-radius: 2px; background: rgba(255,255,255,.35); overflow: hidden; }
+  .bars span i { display: block; height: 100%; width: 0; background: #fff; }
+  .bars span.done i { width: 100%; }
+  .card { position: absolute; inset: 0; padding: 64px 30px 40px; display: flex; flex-direction: column;
+    justify-content: center; opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .45s ease;
+    pointer-events: none; }
+  .card.on { opacity: 1; transform: none; }
+  .t-green { background: var(--green); color: #fff; }
+  .t-lav { background: var(--lav-deep); color: var(--ink); }
+  .t-base { background: var(--base); color: var(--ink); }
+  .t-deep { background: var(--green-deep); color: #fff; }
+  .card::before { content: ""; position: absolute; width: 320px; height: 320px; border-radius: 50%;
+    right: -120px; top: -100px; background: rgba(255,255,255,.10); }
+  .t-base::before { background: rgba(207,195,236,.35); }
+  .kicker { font-size: 15px; font-weight: 600; letter-spacing: .02em; opacity: .85; margin: 0 0 10px; position: relative; }
+  .big { font-size: 88px; line-height: .95; font-weight: 800; letter-spacing: -.04em; margin: 0 0 14px; position: relative; }
+  .mid { font-size: 38px; line-height: 1.08; font-weight: 800; letter-spacing: -.02em; margin: 0 0 14px; position: relative; }
+  .line { font-size: 19px; line-height: 1.4; margin: 0; position: relative; max-width: 340px; }
+  .small { font-size: 14px; opacity: .8; margin-top: 18px; position: relative; }
+  .buddy { width: 132px; height: 132px; background: var(--base); border-radius: 50%; padding: 12px; margin-bottom: 26px;
+    position: relative; animation: bob 3.2s ease-in-out infinite; }
+  .buddy svg { width: 100%; height: 100%; display: block; }
+  @keyframes bob { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-7px) rotate(3deg); } }
+  .foot { position: absolute; left: 30px; right: 30px; bottom: 22px; font-size: 12.5px; opacity: .75; display: flex; justify-content: space-between; }
+  .hint { position: absolute; bottom: 14px; left: 0; right: 0; text-align: center; color: #bbb; font-size: 12px; }
+  canvas { position: absolute; inset: 0; pointer-events: none; z-index: 4; }
+  @media (prefers-reduced-motion: reduce) { .card { transition: none; } .buddy { animation: none; } }
+</style>
+</head>
+<body>
+<div class="stage" id="stage" role="region" aria-label="Your Bounce Back Story. Tap or press the right arrow for the next card.">
+  <div class="bars" id="bars"></div>
+  <div id="cards"></div>
+  <canvas id="confetti"></canvas>
+</div>
+
+<script>
+const SEED = /*BBB_SEED_START*/{"updatedAt": 0, "applications": [], "outreach": [], "landed": {}}/*BBB_SEED_END*/;
+const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "weeklyGoal": 5}/*BBB_SETTINGS_END*/;
+const BUDDY = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="14 16 172 172"><path d="M40,82 Q45.0,56.0 58,30 Q76.0,46.0 86,62 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/><path d="M52.8,69.0 L59.5,42.6 L70.7,54.0 Z" fill="#CFC3EC" stroke="#CFC3EC" stroke-width="4" stroke-linejoin="round"/><path d="M114,62 Q124.0,46.0 142,30 Q155.0,56.0 160,82 Z" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="5" stroke-linejoin="round"/><path d="M129.3,54.0 L140.5,42.6 L147.2,69.0 Z" fill="#CFC3EC" stroke="#CFC3EC" stroke-width="4" stroke-linejoin="round"/><ellipse cx="100.0" cy="112.0" rx="56.0" ry="48.0" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="155.7" cy="116.8" r="15.0" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="150.4" cy="132.8" r="16.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="139.1" cy="146.4" r="13.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="123.0" cy="155.8" r="15.9" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="104.2" cy="159.9" r="15.3" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="84.8" cy="158.2" r="13.7" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="67.3" cy="151.0" r="16.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="53.7" cy="139.0" r="14.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="45.7" cy="123.8" r="14.3" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="44.3" cy="107.2" r="16.4" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="49.6" cy="91.2" r="13.7" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="60.9" cy="77.6" r="15.2" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="77.0" cy="68.2" r="15.9" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="95.8" cy="64.1" r="13.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="115.2" cy="65.8" r="16.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="132.7" cy="73.0" r="15.1" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="146.3" cy="85.0" r="13.8" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><circle cx="154.3" cy="100.2" r="16.5" fill="#2B2B2B" stroke="#2B2B2B" stroke-width="6" stroke-linejoin="round"/><ellipse cx="100.0" cy="112.0" rx="56.0" ry="48.0" fill="#FFFFFF"/><circle cx="155.7" cy="116.8" r="15.0" fill="#FFFFFF"/><circle cx="150.4" cy="132.8" r="16.1" fill="#FFFFFF"/><circle cx="139.1" cy="146.4" r="13.5" fill="#FFFFFF"/><circle cx="123.0" cy="155.8" r="15.9" fill="#FFFFFF"/><circle cx="104.2" cy="159.9" r="15.3" fill="#FFFFFF"/><circle cx="84.8" cy="158.2" r="13.7" fill="#FFFFFF"/><circle cx="67.3" cy="151.0" r="16.4" fill="#FFFFFF"/><circle cx="53.7" cy="139.0" r="14.4" fill="#FFFFFF"/><circle cx="45.7" cy="123.8" r="14.3" fill="#FFFFFF"/><circle cx="44.3" cy="107.2" r="16.4" fill="#FFFFFF"/><circle cx="49.6" cy="91.2" r="13.7" fill="#FFFFFF"/><circle cx="60.9" cy="77.6" r="15.2" fill="#FFFFFF"/><circle cx="77.0" cy="68.2" r="15.9" fill="#FFFFFF"/><circle cx="95.8" cy="64.1" r="13.5" fill="#FFFFFF"/><circle cx="115.2" cy="65.8" r="16.1" fill="#FFFFFF"/><circle cx="132.7" cy="73.0" r="15.1" fill="#FFFFFF"/><circle cx="146.3" cy="85.0" r="13.8" fill="#FFFFFF"/><circle cx="154.3" cy="100.2" r="16.5" fill="#FFFFFF"/><ellipse cx="78.0" cy="108.0" rx="7.5" ry="9.0" fill="#2B2B2B"/><circle cx="80.6" cy="104.8" r="2.8" fill="#FFFFFF"/><ellipse cx="72.0" cy="123.0" rx="7.0" ry="4.5" fill="#CFC3EC" opacity="0.9"/><ellipse cx="122.0" cy="108.0" rx="7.5" ry="9.0" fill="#2B2B2B"/><circle cx="124.6" cy="104.8" r="2.8" fill="#FFFFFF"/><ellipse cx="128.0" cy="123.0" rx="7.0" ry="4.5" fill="#CFC3EC" opacity="0.9"/><path d="M93.0,120.0 Q100.0,116.0 107.0,120.0 Q105.0,127.0 100.0,128.0 Q95.0,127.0 93.0,120.0 Z" fill="#2B2B2B"/><path d="M95.0,133.0 Q95.0,144.0 100.0,144.0 Q105.0,144.0 105.0,133.0 Z" fill="#E9A8B8" stroke="#2B2B2B" stroke-width="2.4" stroke-linejoin="round"/><path d="M89.0,130.0 Q94.0,136.0 100.0,130.0 Q106.0,136.0 111.0,130.0" fill="none" stroke="#2B2B2B" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/><line x1="100.0" y1="127.0" x2="100.0" y2="131.0" stroke="#2B2B2B" stroke-width="3.0" stroke-linecap="round"/></svg>';
+
+(function () {
+  const apps = Array.isArray(SEED.applications) ? SEED.applications : [];
+  const people = Array.isArray(SEED.outreach) ? SEED.outreach : [];
+  const landed = SEED.landed && typeof SEED.landed === "object" ? SEED.landed : {};
+  const name = String(SETTINGS.name || "").trim();
+  const goal = Math.max(1, Number(SETTINGS.weeklyGoal) || 5);
+  const DAY = 86400000;
+  const day = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; };
+  const fmt = (d) => d ? d.toLocaleDateString(undefined, { month: "long", day: "numeric" }) : "";
+  const plural = (n, w) => n + " " + w + (n === 1 ? "" : "s");
+  const weekStart = (d) => { const x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() - (x.getDay() + 6) % 7); return x; };
+
+  // The numbers
+  const appliedDates = apps.map((a) => day(a.dateApplied)).filter(Boolean);
+  const applied = apps.filter((a) => day(a.dateApplied) || ["Applied", "Interviewing", "Offer"].includes(a.stage)).length;
+  const ivs = []; apps.forEach((a) => (Array.isArray(a.interviews) ? a.interviews : []).forEach((iv) => ivs.push(iv)));
+  const thanks = ivs.filter((iv) => iv.thankYouSent).length;
+  const sent = people.filter((p) => day(p.sentOn) || ["Sent", "Replied", "Meeting set"].includes(p.status));
+  const replied = people.filter((p) => day(p.repliedOn) || ["Replied", "Meeting set"].includes(p.status)).length;
+  const chats = people.filter((p) => p.status === "Meeting set").length;
+  const gaps = people.map((p) => { const a = day(p.sentOn), b = day(p.repliedOn); return a && b && b >= a ? Math.round((b - a) / DAY) : null; }).filter((g) => g !== null);
+  const fastest = gaps.length ? Math.min.apply(null, gaps) : null;
+  const starts = appliedDates.concat(people.map((p) => day(p.sentOn)).filter(Boolean));
+  const first = starts.length ? new Date(Math.min.apply(null, starts)) : null;
+  const end = day(landed.acceptedOn) || new Date();
+  const days = first ? Math.max(1, Math.round((end - first) / DAY)) : null;
+
+  // Weeks: best week and longest goal streak
+  const perWeek = {};
+  appliedDates.forEach((d) => { const k = weekStart(d).getTime(); perWeek[k] = (perWeek[k] || 0) + 1; });
+  const best = Object.values(perWeek).reduce((m, n) => Math.max(m, n), 0);
+  let streak = 0;
+  if (appliedDates.length) {
+    let run = 0; const w = weekStart(new Date(Math.min.apply(null, appliedDates))); const last = weekStart(end);
+    while (w <= last) { if ((perWeek[w.getTime()] || 0) >= goal) { run++; streak = Math.max(streak, run); } else run = 0; w.setDate(w.getDate() + 7); }
+  }
+  const role = String(landed.role || "").trim(), company = String(landed.company || "").trim();
+  const newJob = [role, company].filter(Boolean).join(" at ");
+
+  // The cards: [theme, kicker, big, mid, line, small]
+  const C = [];
+  C.push({ t: "t-green", buddy: true, kicker: "Bounce Back Buddy presents", mid: name ? name + "'s bounce back story" : "Your bounce back story", line: "Tap through to see how you did it." });
+  if (days) C.push({ t: "t-lav", kicker: "From day one to yes", big: String(days), line: (days === 1 ? "day" : "days") + " from your first move to your new job.", small: first ? "It all started " + fmt(first) + "." : "" });
+  if (sent.length) C.push({ t: "t-base", kicker: "You started with your people", big: String(sent.length), line: (sent.length === 1 ? "person" : "people") + " you reached out to." + (replied ? " " + plural(replied, "reply") .replace("replys", "replies") + " came back" + (chats ? ", and " + plural(chats, "coffee chat") + " followed." : ".") : ""), small: fastest !== null ? "Fastest reply: " + (fastest === 0 ? "the same day." : plural(fastest, "day") + ".") : "" });
+  if (applied) C.push({ t: "t-green", kicker: "You put yourself out there", big: String(applied), line: (applied === 1 ? "application" : "applications") + " sent.", small: best > 1 ? "Your biggest week: " + best + " in one week." : "" });
+  if (streak > 0) C.push({ t: "t-deep", kicker: "Consistency looks good on you", big: String(streak), line: (streak === 1 ? "week" : "weeks in a row") + " hitting your goal of " + goal + " a week." });
+  if (ivs.length) C.push({ t: "t-lav", kicker: "Then they wanted to meet you", big: String(ivs.length), line: (ivs.length === 1 ? "interview" : "interviews") + ".", small: thanks ? plural(thanks, "thank-you note") + " sent, too. Classy." : "" });
+  if (newJob) C.push({ t: "t-green", confetti: true, kicker: "And then...", mid: "You landed it.", line: newJob + ".", small: day(landed.startDate) ? "Day one: " + fmt(day(landed.startDate)) + "." : "" });
+  C.push({ t: "t-base", buddy: true, kicker: "The end of the search", mid: "From \u201Cjust lost my job\u201D to \u201Cjust got the job.\u201D", line: "You did the work. So proud of you." });
+
+  // Build
+  const cards = document.getElementById("cards"), bars = document.getElementById("bars");
+  const add = (parent, tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; parent.appendChild(e); return e; };
+  C.forEach((c, i) => {
+    const el = add(cards, "section", "card " + c.t);
+    el.setAttribute("aria-hidden", "true");
+    if (c.buddy) { const b = add(el, "div", "buddy"); b.innerHTML = BUDDY; }
+    add(el, "p", "kicker", c.kicker);
+    if (c.big) add(el, "p", "big", c.big);
+    if (c.mid) add(el, "p", "mid", c.mid);
+    if (c.line) add(el, "p", "line", c.line);
+    if (c.small) add(el, "p", "small", c.small);
+    const f = add(el, "div", "foot"); add(f, "span", "", "Bounce Back Buddy"); add(f, "span", "", (i + 1) + " / " + C.length);
+    add(add(bars, "span", ""), "i", "");
+  });
+
+  const reduce = typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let at = -1, timer = null, popped = false;
+  function show(i) {
+    at = Math.max(0, Math.min(C.length - 1, i));
+    [].forEach.call(cards.children, (el, k) => { el.classList.toggle("on", k === at); el.setAttribute("aria-hidden", k === at ? "false" : "true"); });
+    [].forEach.call(bars.children, (el, k) => { el.classList.toggle("done", k < at); const bar = el.firstChild; bar.style.transition = "none"; bar.style.width = k < at ? "100%" : "0"; });
+    const cur = bars.children[at].firstChild;
+    clearTimeout(timer);
+    if (!reduce && at < C.length - 1) {
+      requestAnimationFrame(() => requestAnimationFrame(() => { cur.style.transition = "width 6s linear"; cur.style.width = "100%"; }));
+      timer = setTimeout(() => show(at + 1), 6000);
+    } else cur.style.width = "100%";
+    if (C[at].confetti && !popped && !reduce) { popped = true; confetti(); }
+  }
+  document.getElementById("stage").addEventListener("click", (e) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    show(e.clientX - r.left < r.width * 0.3 ? at - 1 : at + 1);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); show(at + 1); }
+    if (e.key === "ArrowLeft") show(at - 1);
+  });
+  show(0);
+
+  function confetti() {
+    const c = document.getElementById("confetti"), x = c.getContext && c.getContext("2d"); if (!x) return;
+    const r = c.getBoundingClientRect(); c.width = r.width; c.height = r.height;
+    const cols = ["#2E5E4E", "#CFC3EC", "#ECE6F7", "#FFFFFF", "#7FA89A"];
+    const ps = Array.from({ length: 120 }, () => ({ x: Math.random() * c.width, y: -20 - Math.random() * c.height * .5, r: 4 + Math.random() * 5,
+      vx: -1.5 + Math.random() * 3, vy: 2 + Math.random() * 3, a: Math.random() * 6, va: -.2 + Math.random() * .4, col: cols[Math.floor(Math.random() * cols.length)] }));
+    const t0 = performance.now();
+    (function frame(t) { x.clearRect(0, 0, c.width, c.height);
+      ps.forEach((p) => { p.x += p.vx; p.y += p.vy; p.a += p.va; x.save(); x.translate(p.x, p.y); x.rotate(p.a); x.fillStyle = p.col; x.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); x.restore(); });
+      if (t - t0 < 3500) requestAnimationFrame(frame); else x.clearRect(0, 0, c.width, c.height); })(t0);
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 ---
 name: landed-it
-description: The happy ending. When someone accepts a job offer, Bounce Back Buddy celebrates with a look back at their search, helps update LinkedIn (new headline and role, Open to Work off), drafts a celebration post that thanks the people who helped, writes thank-you notes to references, recruiters and their network, closes out other open applications kindly, marks the tracker done, and preps them for the first week. Ends with one light, skippable ask to star Bounce Back Buddy on GitHub. Use when someone says "I got the job", "I accepted the offer", "I landed it", "I signed my offer", "help me announce my new job", "update my LinkedIn for my new role", "how do I withdraw from my other interviews" or "help me get ready for my first day".
+description: The happy ending. When someone accepts a job offer, Bounce Back Buddy celebrates with Your Bounce Back Story, a tappable look back at their whole search, helps update LinkedIn (new headline and role, Open to Work off), drafts a celebration post that thanks the people who helped, writes thank-you notes to references, recruiters and their network, closes out other open applications kindly, marks the tracker done, and preps them for the first week. Ends with one light, skippable ask to star Bounce Back Buddy on GitHub. Use when someone says "I got the job", "I accepted the offer", "I landed it", "I signed my offer", "help me announce my new job", "update my LinkedIn for my new role", "how do I withdraw from my other interviews" or "help me get ready for my first day".
 license: MIT
 ---
 
@@ -20,14 +20,22 @@ They did it. This is the best part of the whole search, so slow down and enjoy i
 ## Step 1: Celebrate
 
 1. Say congratulations like a friend would, with one emoji at most.
-2. Read the Career profile and the tracker, then give them a look back in a few short lines, using only real numbers: weeks searching (from the first Progress log entry), applications sent, interviews, people they reached out to and how many replied, thank-you notes sent, and the fit score for this job if it has one. Name one thing they did that made the difference, like "your reconnect with Sam is what got you in".
-3. Ask for what you need in one short message: the company, the title, the start date, whether it's signed, and what they're happy to share publicly.
+2. Ask for what you need in one short message: the company, the title, the start date, whether it's signed, and what they're happy to share publicly.
+3. **Log it** with the job tracker skill: set this job's stage to "Offer" with "Accepted" and the date in `notes`, and fill in the `landed` block (see the job tracker's data format). The tracker page switches to a celebration. Add a Progress log entry and save the Career profile.
+4. Name one thing they did that made the difference, using only what's real, like "your reconnect with Sam is what got you in".
 
-## Step 2: Log it
+## Step 2: Your Bounce Back Story
 
-With the job tracker skill: set this job's stage to "Offer" with "Accepted" and the date in `notes`, and fill in the `landed` block (see the job tracker's data format). The tracker page switches to a celebration. Add a Progress log entry and save the Career profile.
+Give them a look back at the whole search as a short, tappable story: full-screen cards, one big number each, ending with the job they landed.
+
+1. Make the page in `assets/recap.html` as an HTML artifact, filling in two values and changing nothing else:
+   - `SEED`, between `/*BBB_SEED_START*/` and `/*BBB_SEED_END*/`: the JSON from the "Applications" section, including `landed`.
+   - `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` and `weeklyGoal`, the same as the tracker.
+2. The page works out every number itself from that data: days from their first move to the yes, people reached and replies, fastest reply, applications and their biggest week, their longest goal streak, interviews and thank-you notes, and the role they landed. A card with nothing to show is skipped.
+3. Tell them in one line how it works: tap or use the arrow keys to move through it, and every card is phone-shaped, so they can screenshot any card to share it.
 
 Then show the menu of what's left, in this order, and let them pick. Do all of it by default:
+
 1. Update LinkedIn
 2. A celebration post
 3. Thank-you notes to the people who helped
