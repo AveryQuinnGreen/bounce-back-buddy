@@ -1,6 +1,6 @@
 ---
 name: job-tracker
-description: Keeps the branded Bounce Back Buddy job tracker up to date from the chat, so nobody has to edit a spreadsheet or copy data around. Whenever someone mentions applying, saving a job, an interview, a thank-you note, an offer, a rejection, a follow-up or reaching out to someone in their network, it logs it and refreshes the tracker page with their stats, weekly goal, streak, the people to reach out to, what's due next and milestones. Use when someone says "I applied", "I have an interview", "I sent my thank-you note", "they said no", "I got an offer", "show my tracker", "what do I need to follow up on", "I messaged Sam", "Sam replied", "set up my tracker", or when another Bounce Back Buddy skill finishes work on a specific job.
+description: Keeps the branded Bounce Back Buddy job tracker up to date from the chat, so nobody has to edit a spreadsheet or copy data around. Whenever someone mentions applying, saving a job, an interview, a thank-you note, an offer, a rejection, a follow-up or reaching out to someone in their network, it logs it and refreshes the tracker page with their stats, weekly goal, streak, the people to reach out to, what's due next and milestones. Use when someone says "I applied", "I have an interview", "I sent my thank-you note", "they said no", "I got an offer", "I accepted the offer", "show my tracker", "what do I need to follow up on", "I messaged Sam", "Sam replied", "set up my tracker", or when another Bounce Back Buddy skill finishes work on a specific job.
 license: MIT
 ---
 
@@ -35,6 +35,7 @@ Log as you go, without being asked, whenever the chat shows something happened t
 - Another skill just scored a job, built a resume or cover letter, or prepped an interview for a specific company.
 - The networking skill picked people to reach out to: add each one to `outreach` with status "To reach out".
 - They reached out to someone, heard back, set up a coffee chat or call, or decided to let it go ("I messaged Sam", "Sam replied", "coffee with Sam on Friday").
+- They accepted an offer ("I got the job", "I accepted", "I signed"). Celebrate properly, fill in `landed` as `references/tracker-data.md` describes, and hand off to the landed-it skill for the LinkedIn update, the celebration post, thank-you notes and closing out the other applications.
 
 For each one:
 

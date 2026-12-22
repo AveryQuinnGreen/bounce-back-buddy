@@ -180,11 +180,12 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
   apps.forEach((a) => (Array.isArray(a.interviews) ? a.interviews : []).forEach((iv) => allIv.push({ a, iv, t: when(iv.when) })));
   const pastIv = allIv.filter((x) => x.t && x.t <= now);
   const offers = apps.filter((a) => stageOf(a) === "Offer");
+  const landed = SEED.landed && typeof SEED.landed === "object" && String(SEED.landed.company || SEED.landed.role || "").trim() ? SEED.landed : null;
   const thanksSent = allIv.filter((x) => x.iv.thankYouSent).length;
 
   // Hello and stats
   const name = String(SETTINGS.name || "").trim();
-  $("hello").textContent = name ? "Hey " + name + ", here's your search" : "Here's your job search";
+  $("hello").textContent = landed ? (name ? "You did it, " + name + "!" : "You did it!") : (name ? "Hey " + name + ", here's your search" : "Here's your job search");
   const interviewingNow = apps.filter((a) => stageOf(a) === "Interviewing").length;
   const responses = applied.filter((a) => ["Interviewing", "Offer"].includes(stageOf(a)) || (a.interviews || []).length).length;
   const stats = [
@@ -279,7 +280,8 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
     ["🚀", "First application", applied.length >= 1], ["🔥", "5 applications", applied.length >= 5],
     ["💪", "10 applications", applied.length >= 10], ["🏔️", "25 applications", applied.length >= 25],
     ["🎤", "First interview", allIv.length >= 1], ["⭐", "Goal week", weeks.some((w) => w.n >= goal)],
-    ["💌", "3 thank-you notes", thanksSent >= 3], ["🏆", "First offer", offers.length >= 1]
+    ["💌", "3 thank-you notes", thanksSent >= 3], ["🏆", "First offer", offers.length >= 1],
+    ["🎉", "Landed it", !!landed]
   ].filter((b) => thanks || b[1] !== "3 thank-you notes");
   const got = B.filter((b) => b[2]).length;
   $("badgeNote").textContent = got + " of " + B.length;
@@ -287,8 +289,10 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
 
   // What Buddy says
   let say;
+  const newJob = landed ? [String(landed.role || "").trim(), String(landed.company || "").trim()].filter(Boolean).join(" at ") : "";
   const late = todo.filter((t) => t.rank === 0).length;
-  if (!apps.length && toReach.length) say = "Start with your people: " + toReach.length + " reconnect note" + (toReach.length > 1 ? "s are" : " is") + " waiting. Ask Claude for a draft!";
+  if (landed) say = "You landed it: " + newJob + (day(landed.startDate) ? ", starting " + fmt(day(landed.startDate)) : "") + ". So proud of you!";
+  else if (!apps.length && toReach.length) say = "Start with your people: " + toReach.length + " reconnect note" + (toReach.length > 1 ? "s are" : " is") + " waiting. Ask Claude for a draft!";
   else if (!apps.length && people.length) say = "You're reaching out, love it. Tell Claude when someone replies.";
   else if (!apps.length) say = "Your tracker's ready! Tell Claude about your first application and I'll start cheering.";
   else if (offers.length) say = "An offer! You did the work and it paid off. So proud of you.";
@@ -311,7 +315,7 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
     const t0 = performance.now(); const step = (t) => { const k = Math.min(1, (t - t0) / 900); el.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   });
-  if (offers.length && !reduce) confetti();
+  if ((offers.length || landed) && !reduce) confetti();
   function confetti() {
     const c = $("confetti"), x = c.getContext("2d"); if (!x) return;
     c.width = innerWidth; c.height = innerHeight;

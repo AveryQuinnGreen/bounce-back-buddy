@@ -2,7 +2,7 @@
 
 # Bounce Back Buddy
 
-Just lost your job? That's a lot, and you don't have to do the next part alone. Bounce Back Buddy is a free Claude plugin that helps you move fast without losing your voice or your honesty: a quick career interview, tailored resumes and cover letters you can export as PDFs, a fit score for every job, interview prep, networking help and a tracker that keeps it all straight.
+Just lost your job? That's a lot, and you don't have to do the next part alone. Bounce Back Buddy is a free Claude plugin that helps you move fast without losing your voice or your honesty: a quick career interview, tailored resumes and cover letters you can export as PDFs, a fit score for every job, interview prep, networking help, a tracker that keeps it all straight, and a proper celebration when you land the job.
 
 It's built on a real job search that worked. Claude drafts, checks and coaches. You review everything and you send everything.
 
@@ -19,6 +19,7 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 | **Interview prep** | Company briefing, interviewer research from their LinkedIn profile PDF, your pitch, likely questions with STAR answers, questions to ask, mock practice, salary prep and optional thank-you notes. |
 | **Check-in** | Feels like a buddy who remembers. Each chat opens with a warm line about your progress and where you left off. Say "I'm done for today" for a recap and your next 1 to 3 steps. Fridays bring a weekly review, and your follow-ups, interviews and thank-you notes can go on your calendar with alerts built in. |
 | **Job tracker** | A page that keeps score as you go: a weekly goal with a streak, what's due next, your pipeline, the people you're reaching out to and milestones to unlock. You never update it by hand. Just tell Claude what happened. |
+| **Landed it** | The happy ending. When you accept an offer, Buddy celebrates with a look back at your search, helps you update LinkedIn and turn off Open to Work, drafts a celebration post and thank-you notes for the people who helped, closes out your other applications kindly and gets you ready for your first week. |
 
 ## What you need
 
@@ -42,7 +43,7 @@ Using Claude Code? Run `/plugin marketplace add AveryQuinnGreen/bounce-back-budd
 3. Open a new chat in that project and say **"Get started with Bounce Back Buddy"** again. Setup and the career interview happen there.
 4. At the end, Buddy offers to save your **Career profile** to the project for you. Say yes, and every chat in the project reads it from there. If saving ever doesn't work, Buddy gives you the file and the steps to add it yourself.
 
-The order that works best: get started, then networking ("Who should I reach out to?"), then jobs ("Score this job", "Tailor my resume for this"). After that, just talk to it: "I applied to Acme", "I have an interview Thursday", "I sent my thank-you note". The tracker updates itself from what you say.
+The order that works best: get started, then networking ("Who should I reach out to?"), then jobs ("Score this job", "Tailor my resume for this"). After that, just talk to it: "I applied to Acme", "I have an interview Thursday", "I sent my thank-you note". The tracker updates itself from what you say. And when you get the yes, say **"I got the job!"**
 
 **We recommend voice mode for the career interview.** Tap the voice button in the Claude app and just talk. It's quicker than typing, and your stories come out in your own words, which makes your resume and notes sound more like you.
 

@@ -37,7 +37,8 @@ The "Applications" section of the Career profile holds one JSON block in this sh
       "nextFollowUp": "2026-12-09",
       "notes": "Asked for a 20-minute coffee chat."
     }
-  ]
+  ],
+  "landed": {}
 }
 ```
 
@@ -58,3 +59,9 @@ The "Applications" section of the Career profile holds one JSON block in this sh
 - `repliedOn` (optional) is the date they heard back, so the weekly review can count replies. Use "" until then.
 - `sentOn` is the date they sent the first note. `nextFollowUp` defaults to 7 days after that while the status is Sent.
 - "Closed" covers no reply after a follow-up, or "not right now". Keep it kind; it's not a failure.
+
+## Landed (when they accept an offer)
+
+- `landed` is {} until they accept an offer. Then fill it in, with the landed-it skill: `{ "company": "Northwind", "role": "Director of Revenue Operations", "acceptedOn": "2026-12-20", "startDate": "2027-01-04" }`. Use "" for anything they haven't shared.
+- The accepted job keeps stage "Offer", with "Accepted" and the date in its `notes`.
+- Once `landed` has a company or role, the page turns into a celebration: a "You did it" hello, confetti and a "Landed it" milestone.
