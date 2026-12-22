@@ -1,6 +1,6 @@
 ---
 name: job-review
-description: Reviews one job posting against the person's Career profile and gives an honest fit score out of 100 on a score sheet, with gaps named and a clear apply, apply-if or skip call. Use when someone pastes a job link or description, asks "should I apply", "is this a good fit", "score this job" or "review this posting", or before building a resume for a new job.
+description: Reviews one job posting (a link, the pasted description or a screenshot) against the person's Career profile and gives an honest fit score out of 100 on a score sheet, with gaps named and a clear apply, apply-if or skip call. Use when someone pastes a job link or description, asks "should I apply", "is this a good fit", "score this job" or "review this posting", or before building a resume for a new job.
 license: MIT
 ---
 
@@ -16,7 +16,7 @@ Warm and direct, a little playful. Give the verdict first, then the why. Be hone
 
 1. Read the Career profile. You need target roles, location and work style, commute, pay floor, deal-breakers, and experience. If there's no profile, ask for those basics and their resume, and tell them the score will be rougher without the full profile.
 2. If the tracker's "outreach" list in the Career profile is empty, mention once, in one line, that a quick networking pass first often pays off ("who should I reach out to?"), then carry on with this job.
-3. Get the job: open the link if you can. If you can't, ask them to paste the description. Note the company, title, location, work style, pay range if listed, and the date posted if shown.
+3. Get the job: open the link if you can. If you can't (LinkedIn job pages often need a sign-in), ask them to paste the description or share a screenshot, and read that. Note the company, title, location, work style, pay range if listed, and the date posted if shown.
 
 ## Step 2: Score
 

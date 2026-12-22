@@ -2,7 +2,7 @@
 
 Last updated: December 16, 2026
 
-Bounce Back Buddy is a free, open-source Claude plugin. It's made of plain instructions, templates and two small scripts that run inside Claude. It has no servers, no accounts and no tracking, and it collects or stores nothing itself.
+Bounce Back Buddy is a free, open-source Claude plugin. It's made of plain instructions, templates and three small scripts that run inside Claude. It has no servers, no accounts and no tracking, and it collects or stores nothing itself.
 
 ## What it uses
 

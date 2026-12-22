@@ -13,11 +13,11 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 | **Getting started** | Gets you fully set up, at your own pace: what you're aiming for, your current resume and LinkedIn profile, your voice, the career interview, a LinkedIn refresh, a master resume and master cover letter filled in from your story, your tracker and reminders, plus an optional layoff to-do list for the deadlines people often miss if you were laid off, or tips for keeping your search quiet if you're still working. |
 | **Career interview** | About 20 quick questions, one at a time, on your last three roles and the wins worth bragging about. Builds your Career profile and story bank. We recommend doing it in voice mode: it's faster and you'll sound more like you. Pause any time. |
 | **Networking** | Do this before you apply. Two pieces: first, the people already in your network worth reconnecting with now (senior people, connections posting that they're hiring, recruiters and your champions), then who to approach at the companies you want. Buddy posts ready-made LinkedIn search links in the chat; you open them and upload screenshots, so there's no guessing. Skips the company that just let you go, or the one you still work for, and leans on the jobs before it. Picks the 10 to 15 people to contact first, adds them to your tracker, drafts warm notes in your voice and finds events in your field. |
-| **Job review** | Paste a job and get a fit score out of 100, with gaps named and a clear call: apply, apply if you can cover the gaps honestly, or skip. |
+| **Job review** | Paste a job (or share a screenshot) and get a fit score out of 100, with gaps named and a clear call: apply, apply if you can cover the gaps honestly, or skip. |
 | **Resume builder** | A resume tailored to one job, made from your master resume in a clean one-page layout, as a new Claude Doc you can export to PDF or Word, plus a plain version for application systems. Includes a claim check and a sounds-like-you check. |
 | **Cover letter writer** | A short, specific cover letter in your voice, made from your master cover letter, as a Claude Doc you can export to PDF or Word. |
 | **Interview prep** | Company briefing, interviewer research from their LinkedIn profile PDF, your pitch, likely questions with STAR answers, questions to ask, mock practice, salary prep and optional thank-you notes. |
-| **Check-in** | Feels like a buddy who remembers. Each chat opens with a warm line about your progress and where you left off. Say "I'm done for today" for a recap and your next 1 to 3 steps. Fridays bring a weekly review, and your follow-ups, interviews and thank-you notes can go on your calendar with alerts built in. |
+| **Check-in** | Feels like a buddy who remembers. Each chat opens with a warm line about your progress and where you left off. Say "I'm done for today" for a recap and your next 1 to 3 steps. Once a day you also get fresh LinkedIn job links from the past 24 hours, built from your target roles: open them, and share any job that catches your eye for a fit score. Fridays bring a weekly review, and your follow-ups, interviews and thank-you notes can go on your calendar with alerts built in. |
 | **Job tracker** | A page that keeps score as you go: a weekly goal with a streak, what's due next, your pipeline, the people you're reaching out to and milestones to unlock. You never update it by hand. Just tell Claude what happened. Each chat shows a fresh copy built from your Career profile, so the newest one is always current. |
 | **Landed it** | The happy ending. When you accept an offer, Buddy celebrates with Your Bounce Back Story, a tappable look back at your whole search, helps you update LinkedIn and turn off Open to Work, drafts a celebration post and thank-you notes for the people who helped, closes out your other applications kindly, drafts a resignation letter and notice plan if you're leaving a job, and gets you ready for your first week. |
 
@@ -58,10 +58,11 @@ Most of Bounce Back Buddy works in any Claude chat. A few extras need more:
 
 ## What it runs, sends and fetches
 
-Bounce Back Buddy is skills and plain instructions, plus two small, readable Python scripts that use only Python's standard library and make no network calls:
+Bounce Back Buddy is skills and plain instructions, plus three small, readable Python scripts that use only Python's standard library and make no network calls:
 
 - `skills/networking/scripts/search_links.py` builds LinkedIn search links for Buddy to post in the chat. It doesn't open them; you do, while signed in to LinkedIn.
 - `skills/check-in/scripts/make_ics.py` turns your tracker data into a calendar file (.ics) you can import.
+- `skills/check-in/scripts/job_links.py` builds your daily LinkedIn job search links. It doesn't open them either.
 
 The job tracker is a single HTML page with no outside scripts, fonts or tracking. The plugin has no servers of its own, adds no connectors and sends your data nowhere. When you've turned them on in Claude, it uses Claude's own web search (company research, events, current jobs for people you pick) and the mail and calendar connectors you choose to connect.
 

@@ -28,6 +28,9 @@ Last updated: [date]
 - Morning recap: [set up / no]
 - Last weekly review: [date]
 - Last feedback ask: [date]
+- Daily job links: [on / off]
+- Job link levels: [like mid-senior, director]
+- Job alert tip shown: [date]
 
 ## My files
 - Master resume:
