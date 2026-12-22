@@ -5,14 +5,14 @@
     "url": "https://github.com/AveryQuinnGreen"
   },
   "metadata": {
-    "description": "Bounce Back Buddy, a warm and fast Claude plugin for people who just lost a job.",
+    "description": "Bounce Back Buddy, a warm and fast Claude plugin for anyone looking for their next job.",
     "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "bounce-back-buddy",
       "source": "./",
-      "description": "A warm, fast job search buddy for people who just lost a job: career interview, honest tailored resumes and cover letters, fit scores, interview prep, networking and a tracker.",
+      "description": "A warm, fast job search buddy for anyone looking for their next job, after a layoff or while still working: career interview, honest tailored resumes and cover letters, fit scores, interview prep, networking and a tracker.",
       "version": "1.0.0",
       "author": {
         "name": "Avery Green"

@@ -9,6 +9,7 @@
 
 ## By group
 - **Reconnecting with their network (Piece 1):** warm and personal. How you know each other, the news in one plain line ("my role was cut last month"), what you're looking for, and one easy ask: "Would you be up for a quick catch-up?" or "Do you know anyone hiring for this?" No apologies, no pressure.
+- **Quiet search (still working):** the same warmth, but frame it as catching up or exploring ("I've started thinking about what's next"), never as an announcement, and ask them to keep it between you. Nothing about their current employer.
 - **Champion (a former boss, mentor or coworker, usually from the jobs before the last one):** the warmest of all. Remind them of something you did together, and it's fine to ask if they'd be a reference or keep an ear out.
 - **Posted that they're hiring:** name the role from their post, give one relevant result, and ask if they'd be open to a quick chat or the best way to apply.
 - **Former coworker:** warm and casual, mention the shared work.

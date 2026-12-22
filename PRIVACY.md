@@ -12,7 +12,7 @@ To help with your job search, Buddy reads what you choose to share in your Claud
 - Your work history, wins, targets and writing samples, for your Career profile, resumes, cover letters and interview prep.
 - Your current resume and LinkedIn profile, if you share them.
 - LinkedIn search screenshots, if you upload them for networking help.
-- Your mail and calendar, only if you connect them to Claude yourself. Buddy only reads them, unless you ask it to add a reminder to your calendar.
+- Your mail and calendar, only if you connect them to Claude yourself. Buddy only reads them, unless you ask it to add a reminder to your calendar. If you're looking while still working, Buddy suggests connecting personal accounts only, never work ones.
 
 ## Where it's kept
 

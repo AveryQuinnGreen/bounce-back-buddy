@@ -56,7 +56,7 @@ For each story, make sure you have all four parts, and Dig once for any that's m
 
 1. Here are the skills and tools I've heard. Which are strong, which are "I've used it", and which should we never claim?
 2. How do you like to work, and what kind of team and manager brings out your best?
-3. Who's in your corner? Name a boss, mentor or coworker from the jobs before your last one who'd vouch for you. (Networking starts with them.)
+3. Who's in your corner? Name a boss, mentor or coworker from the jobs before your last or current one who'd vouch for you. (Networking starts with them.)
 
 ## Go deeper (only if they ask)
 

@@ -2,7 +2,7 @@
 
 A one-time checklist for the first few weeks, because a few of these have deadlines that are easy to miss. Keep it general and point to official sources. Don't give legal, tax or financial advice, and don't tell them which option to pick.
 
-Offer it once, in step 1, in one line: "Want a quick checklist of the things people often miss in the first weeks after a layoff, like health insurance and unemployment?" If they say yes, show it as a short checklist and save it to the Career profile under "Layoff to-do". If they're not in the US, say these are US examples and suggest they check their own government's pages for the same topics.
+Offer it once, in step 1, only to people who were laid off or are between jobs, in one line: "Want a quick checklist of the things people often miss in the first weeks after a layoff, like health insurance and unemployment?" If they say yes, show it as a short checklist and save it to the Career profile under "Layoff to-do". If they're not in the US, say these are US examples and suggest they check their own government's pages for the same topics.
 
 ## The checklist
 

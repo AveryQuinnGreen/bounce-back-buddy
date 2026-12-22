@@ -15,7 +15,7 @@ Every resume, cover letter, interview answer and outreach note gets built from w
 - **Chase numbers, kindly.** Counts, dollars, percentages, time saved, before and after. An honest estimate is fine; record it as "about". No number? Ask what got better and how they knew.
 - **Never invent or inflate.** Only record what they told you. If they say they didn't do something or barely touched a tool, add it to "Things not to claim".
 - **Don't re-ask what you already have.** Read the Career profile and the current resume and LinkedIn profile they shared first, and skip every question they already answer. For facts you already have, like titles and dates, confirm them in one quick line instead of asking. That's the biggest time saver.
-- **Be kind about the job loss.** If it comes up, acknowledge it once and keep moving. Never press for details they don't offer.
+- **Be kind about why they're looking.** If they lost a job, acknowledge it once and keep moving. If they're still working, keep it light and never press for details about their current employer. Never press for details they don't offer.
 - **Short reactions.** A quick line ("Ooh, 0 to 4 BDRs in a year, love that"), then the next question. No essays, no recaps mid-interview.
 
 ## Talking it through out loud
@@ -51,7 +51,7 @@ The questions, with follow-ups and the "go deeper" extras, are in `references/qu
 1. **The big picture (3).** What they're the go-to person for, what they want more of next, and how they'd like to explain why they're looking.
 2. **The last three roles (12).** Newest first: about five questions on the most recent role, four on the one before and three on the third. Scope, what they built or changed, the biggest win with a number, and tools. Stop at three roles; older ones only get a title, company and dates, ideally from their resume.
 3. **Stories (3).** Three STAR stories (situation, task, action, result): their proudest win, a time they led or influenced without authority, and a mistake and what they learned. Reuse wins from Part 2 and ask only for the missing pieces.
-4. **Skills and you (3).** Confirm which skills and tools are strong and which to never claim, how they like to work, and who their champions are: a boss, mentor or coworker from the jobs before their last one who'd vouch for them (people at the company that just laid them off can feel awkward to ask right now). Save the champions to the "Networking" section.
+4. **Skills and you (3).** Confirm which skills and tools are strong and which to never claim, how they like to work, and who their champions are: a boss, mentor or coworker from the jobs before their last one who'd vouch for them (people at the company that just laid them off can feel awkward to ask right now, and if they're still working, people at their current job shouldn't hear about the search yet). Save the champions to the "Networking" section.
 
 ## Pausing
 

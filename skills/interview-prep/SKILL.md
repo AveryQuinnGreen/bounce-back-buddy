@@ -38,7 +38,7 @@ Draft "tell me about yourself" for 60 to 90 seconds, shaped to the role and the 
 
 ## Step 5: Likely questions and answers
 
-List eight to ten questions they're likely to get, from the posting, the interviewers' backgrounds and common questions for the role. For each, a short STAR answer outline (situation, task, action, result) from their story bank, noting which story it uses. Include how to talk about why they're looking, positively and briefly. Flag any question their profile can't answer well yet and help them prepare an honest answer.
+List eight to ten questions they're likely to get, from the posting, the interviewers' backgrounds and common questions for the role. For each, a short STAR answer outline (situation, task, action, result) from their story bank, noting which story it uses. Include how to talk about why they're looking, positively and briefly. If they're still working, follow the getting started skill's `references/quiet-search.md`: a forward-looking answer that never criticizes their current employer, interview times planned around work, references that don't include their current manager yet, and nothing confidential from their current job. Flag any question their profile can't answer well yet and help them prepare an honest answer.
 
 ## Step 6: Questions to ask
 

@@ -18,10 +18,11 @@ Do this before they start applying. Most new jobs come through people they alrea
 - **Their voice.** Follow their voice notes.
 - **Links go in the chat.** Post every LinkedIn search link right in your chat message, as a short list of clickable links with plain names. Never tuck them inside a doc, file, table or the Career profile, where they're easy to miss.
 - **Go easy on the company that just let them go.** Don't suggest reaching out to people who still work at the company that just laid them off; asking them for help or a reference can feel awkward right now. Focus on people from the jobs before that, and on ex-coworkers who've since moved on. If they name someone from that company themselves, help them, no questions asked.
+- **Keep a quiet search quiet.** If they're still working and their search is quiet, leave out everyone at their current employer, frame every note as catching up or exploring rather than announcing a search, ask the person to keep it between them, and skip the "I'm looking" post. Follow the getting started skill's `references/quiet-search.md`.
 
 ## Step 1: Gather
 
-1. Read the Career profile: target roles, target companies (under "What I'm looking for"), location, field, the last three roles (note which company just laid them off), and the champions from the career interview (people who'd vouch for them).
+1. Read the Career profile: target roles, target companies (under "What I'm looking for"), location, field, the last three roles (note which company just laid them off, or which one they still work for), their situation and whether the search is quiet, and the champions from the career interview (people who'd vouch for them).
 2. Only if the Career profile has no target companies yet, ask for up to ten. "No idea yet" is fine; Piece 2 can wait. Save any they give under "Target companies" in the Career profile, so nobody asks again.
 
 ## Step 2: Piece 1, people already in your network
@@ -36,7 +37,7 @@ This is the part that gets people hired, so it comes first.
    Put them in your message as a numbered list of clickable links, like "1. [Senior people you know](link)". Nothing else in that message but the links and the ask below.
 2. **Ask clearly for screenshots.** Say it plainly, for example: "Open each link while you're signed in to LinkedIn, then take a screenshot of each results page (scroll and grab a second one if there are more people) and upload them all here. I'll read them and pick who to reach out to." Pasting the text works too. If a link doesn't apply the filters, `references/linkedin-searches.md` has the steps to set them by hand; share those in chat too.
 3. **Add their champions** from the Career profile. If the profile has none, ask once: "Who's in your corner? A boss, mentor or coworker from the jobs before your last one who'd vouch for you."
-4. **Pick the 10 to 15 to contact first,** in this order: champions; people who posted that they're hiring in a field that fits; senior people in their field or at companies that fit their targets; recruiters in their field. Prefer people they actually worked with or know, especially from the jobs before their last one. Leave out anyone who still works at the company that just laid them off (unless they named that person), and anyone they say they'd never message.
+4. **Pick the 10 to 15 to contact first,** in this order: champions; people who posted that they're hiring in a field that fits; senior people in their field or at companies that fit their targets; recruiters in their field. Prefer people they actually worked with or know, especially from the jobs before their last one. Leave out anyone who still works at the company that just laid them off (unless they named that person), anyone at their current employer if they're still working, and anyone they say they'd never message.
 5. **Show the list** as a short table: name, current title and company (as LinkedIn showed it), why them, and the ask (reconnect, ask about the open role, or ask for an intro). Ask them to cross off anyone they'd skip.
 6. **Add them to the tracker.** Add each person they keep to the job tracker's `outreach` list with status "To reach out", their reason, and their profile link if you have it (the job tracker skill has the format). Refresh the tracker page so they see "Your people" there.
 
@@ -49,7 +50,7 @@ This is the part that gets people hired, so it comes first.
    - **A recruiter there:** a short, clear note with the target role and one result.
    - **A 2nd connection:** ask the mutual connection for a quick intro, and draft that ask.
 3. Keep it to two or three people per company, and add the ones they keep to the tracker's `outreach` list too.
-4. If a target company is the one that just laid them off, skip it unless they ask.
+4. If a target company is the one that just laid them off, or the one they still work for, skip it unless they ask.
 
 ## Using the script
 
@@ -71,7 +72,7 @@ Don't offer this; the LinkedIn links show current jobs better. If they ask you t
 
 For each person they keep, follow `references/outreach.md`:
 
-- **Piece 1, reconnect notes:** warm and personal. Mention how they know each other, share the news simply (their role was cut and they're looking for what's next), say what they're looking for, and make one easy ask. If the person posted that they're hiring, name the role.
+- **Piece 1, reconnect notes:** warm and personal. Mention how they know each other, share the news simply (their role was cut and they're looking for what's next, or, for a quiet search, that they're exploring what's next and would appreciate it staying between them), say what they're looking for, and make one easy ask. If the person posted that they're hiring, name the role.
 - **Piece 2, target company notes:** as `references/outreach.md` describes for each kind of person.
 
 Make a LinkedIn message version and, if they have the email address, an email version. Mark anything you're unsure of with [check this].
@@ -80,7 +81,7 @@ When they send a note, update that person in the tracker's `outreach` list to "S
 
 ## Step 5: Optional "I'm looking" post
 
-Offer to draft a LinkedIn post saying they're open to new roles: two or three short paragraphs, what they're great at with one real result, what they're looking for, and how people can help. Warm, confident, never apologetic. They decide whether and when to post it.
+Skip this step if their search is quiet. Otherwise, offer to draft a LinkedIn post saying they're open to new roles: two or three short paragraphs, what they're great at with one real result, what they're looking for, and how people can help. Warm, confident, never apologetic. They decide whether and when to post it.
 
 ## Step 6: Events
 

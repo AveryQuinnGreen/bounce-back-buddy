@@ -5,6 +5,8 @@ The knowledge base for every Bounce Back Buddy skill. It lives in your Bounce Ba
 Last updated: [date]
 
 ## What I'm looking for
+- Situation: [laid off or between jobs / looking while still working]
+- Keep my search quiet: [yes / no]
 - Target roles:
 - Target companies (up to 10):
 - Location and work style (remote, hybrid, office):
@@ -90,7 +92,7 @@ Newest first. One short entry per session, added by Claude at each wrap-up. The 
 - [date]: [what got done]. Open: [anything left hanging]. Next: [1 to 3 steps].
 
 ## Layoff to-do
-From getting started, if you wanted it. Claude ticks items off as you tell it.
+From getting started, only if you were laid off and wanted it. Claude ticks items off as you tell it.
 - [ ] [item]
 
 ## Setup progress
