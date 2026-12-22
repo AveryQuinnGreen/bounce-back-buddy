@@ -14,7 +14,7 @@ The applications, and the people to reach out to, live in the "Applications" sec
 
 ## The page
 
-The tracker is the HTML page in `assets/tracker.html`. Make it as an HTML artifact, filling in two values and changing nothing else. Each chat makes its own copy of the page, and the data always comes from the Career profile, so the newest chat's page is the current one. If they ask why an older page looks out of date, tell them that in one line and show a fresh one.
+The tracker is the HTML page in `assets/tracker.html`. Make it as an HTML artifact, filling in two values and changing nothing else. Each chat makes its own copy of the page, and the data always comes from the Career profile, so the newest chat's page is the current one. If they ask why an older page looks out of date, tell them that in one line and show a fresh one. The check-in skill shows a fresh page at the start and end of every chat.
 
 - `SEED`, between `/*BBB_SEED_START*/` and `/*BBB_SEED_END*/`: the JSON from the "Applications" section, with `updatedAt` set to the current time in milliseconds since 1970.
 - `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` (true, false or "sometimes", from the Career profile), and `weeklyGoal`, the number of applications they're aiming for each week (5 unless they picked another number).

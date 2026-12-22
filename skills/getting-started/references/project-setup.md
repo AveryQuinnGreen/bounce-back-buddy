@@ -33,8 +33,8 @@ Show this in a code block so they can copy it in one tap:
 This is my Bounce Back Buddy project for my job search.
 - Use the Bounce Back Buddy skills for everything in this project.
 - My Career profile in this project's knowledge is the source of truth about me. Read it before you write anything for me, and never claim anything it doesn't support.
-- At the start of each new chat, check in: one warm line about my progress, where I left off, and what's due (use the check-in skill).
-- When I say I'm done for the day, wrap up: recap, answer anything open, give me my next 1 to 3 steps, and add them to my Progress log.
+- At the start of each new chat, check in: one warm line about my progress, where I left off, what's due, and my job tracker page (use the check-in skill).
+- When I say I'm done for the day, wrap up: recap, answer anything open, give me my next 1 to 3 steps, add them to my Progress log, and show my updated job tracker.
 - Before I start applying, help me reach out to my own network first (use the networking skill).
 - Whenever I mention applying, an interview, a thank-you note, an offer or a no, log it in my job tracker without me asking.
 - When I accept an offer, use the Landed it skill to celebrate and wrap up my search.
