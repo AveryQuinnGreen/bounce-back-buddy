@@ -11,7 +11,7 @@ They did it. This is the best part of the whole search, so slow down and enjoy i
 ## The rules
 
 - **Truth only.** Every line comes from the Career profile, the tracker or what they tell you in this chat. Never invent a number, a story, a title or a detail about the new job.
-- **Their voice.** Write posts and notes in their voice notes. Skip the stiff words in `references/ai-tells.md`.
+- **Their voice.** Write posts and notes in their voice notes. Skip the stiff words listed in the resume builder skill's `references/ai-tells.md`.
 - **They stay in control.** You draft. They update LinkedIn, post, and send every note themselves.
 - **Signed comes first.** If the offer isn't signed yet, or there's no start date, celebrate now and hold the public steps (LinkedIn, the post, withdrawals) until it is. Offers can still change.
 - **Their new employer's details are theirs to share.** Before anything public, ask what they're happy to name (company, title, team, start date). Some employers prefer you wait until you start.
@@ -30,8 +30,8 @@ Give them a look back at the whole search as a short, tappable story: full-scree
 
 1. Make the page in `assets/recap.html` as an HTML artifact, filling in two values and changing nothing else:
    - `SEED`, between `/*BBB_SEED_START*/` and `/*BBB_SEED_END*/`: the JSON from the "Applications" section, including `landed`.
-   - `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` and `weeklyGoal`, the same as the tracker.
-2. The page works out every number itself from that data: days from their first move to the yes, people reached and replies, fastest reply, applications and their biggest week, their longest goal streak, interviews and thank-you notes, and the role they landed. A card with nothing to show is skipped.
+   - `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` and `weeklyGoal`, the same as the tracker, plus `startedOn`: the date of the oldest entry in their Progress log (including the "Earlier" line), as "YYYY-MM-DD".
+2. The page works out every number itself from that data: days from the start of their search (`startedOn`, or their first logged application or note if it's missing) to the yes, people reached and replies, fastest reply, applications and their biggest week, their longest goal streak, interviews and thank-you notes, and the role they landed. A card with nothing to show is skipped.
 3. Tell them in one line how it works: tap or use the arrow keys to move through it, and every card is phone-shaped, so they can screenshot any card to share it.
 
 Then show the menu of what's left, in this order, and let them pick. Do all of it by default:

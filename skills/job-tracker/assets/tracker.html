@@ -211,7 +211,7 @@ const SETTINGS = /*BBB_SETTINGS_START*/{"name": "", "thankYouNotes": true, "week
 
   // Up next
   const todo = [];
-  if (thanks) pastIv.filter((x) => !x.iv.thankYouSent).forEach((x) => {
+  if (thanks) pastIv.filter((x) => !x.iv.thankYouSent && x.iv.thankYouWanted !== false).forEach((x) => {
     const late = now - x.t > DAY;
     todo.push({ rank: late ? 0 : 1, tag: late ? ["t-late", "Thank-you late"] : ["t-due", "Thank-you due"], text: "Note to " + (x.iv.with || "your interviewer") + " at " + x.a.company });
   });

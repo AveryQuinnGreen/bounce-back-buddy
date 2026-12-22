@@ -176,7 +176,7 @@ def main(argv=None):
             cal.event(("iv", app.get("id"), iv.get("id"), iv.get("when")), f"Interview: {label}", desc,
                       when, when + dt.timedelta(hours=1), alarm_minutes=60)
             counts["interviews"] += 1
-            if notes_on and not iv.get("thankYouSent"):
+            if notes_on and not iv.get("thankYouSent") and iv.get("thankYouWanted") is not False:
                 t = when + dt.timedelta(hours=2)  # a ping soon after the interview, well inside 24 hours
                 cal.event(("ty", app.get("id"), iv.get("id"), iv.get("when")),
                           f"Thank-you note: {who or company}",

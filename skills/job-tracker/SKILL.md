@@ -14,10 +14,10 @@ The applications, and the people to reach out to, live in the "Applications" sec
 
 ## The page
 
-The tracker is the HTML page in `assets/tracker.html`. Make it as an HTML artifact, filling in two values and changing nothing else:
+The tracker is the HTML page in `assets/tracker.html`. Make it as an HTML artifact, filling in two values and changing nothing else. Each chat makes its own copy of the page, and the data always comes from the Career profile, so the newest chat's page is the current one. If they ask why an older page looks out of date, tell them that in one line and show a fresh one.
 
 - `SEED`, between `/*BBB_SEED_START*/` and `/*BBB_SEED_END*/`: the JSON from the "Applications" section, with `updatedAt` set to the current time in milliseconds since 1970.
-- `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` (true or false, from the Career profile), and `weeklyGoal`, the number of applications they're aiming for each week (5 unless they picked another number).
+- `SETTINGS`, between `/*BBB_SETTINGS_START*/` and `/*BBB_SETTINGS_END*/`: their first name, `thankYouNotes` (true, false or "sometimes", from the Career profile), and `weeklyGoal`, the number of applications they're aiming for each week (5 unless they picked another number).
 
 The page shows their totals, a weekly goal ring with a streak, what's due next (thank-you notes, follow-ups, upcoming interviews, people to nudge), their pipeline from Saved to Offer, "Your people" (who to reach out to, why, and where each one stands), and milestones they unlock, with a little confetti for an offer. It's read-only on purpose.
 
@@ -43,7 +43,7 @@ For each one:
 2. Add or change the entry. Fill in what you know from the chat (company, role, link, fit score, resume version) and ask only for what's truly missing, in one short line.
 3. Defaults for people: status "Sent" with today's date as `sentOn` and a nudge date 7 days later when they've messaged someone; "Replied" with today's date as `repliedOn` when they hear back; "Meeting set" for a chat or call; "Closed" when it's done or there's no reply after one follow-up.
    Defaults for jobs: stage "Applied" with today's date when they've applied; a follow-up date 7 days after applying, or 5 business days after an interview; stage "Closed" for a no or a withdrawal, with a kind word.
-4. When they log an interview and thank-you notes are on, say a note is due within 24 hours and offer to draft it. When a new interview, follow-up or nudge date is logged, offer in one line to add it to their calendar (or refresh their calendar file), with the check-in skill.
+4. When they log an interview and thank-you notes are on, say a note is due within 24 hours and offer to draft it. If their setting is "sometimes", ask in one line whether they'd like to send one for this interview, and save the answer as `thankYouWanted` on that interview. When they log an offer they haven't accepted yet, congratulate them and offer salary prep with the interview prep skill before they decide. When a new interview, follow-up or nudge date is logged, offer in one line to add it to their calendar (or refresh their calendar file), with the check-in skill.
 5. Save the Career profile to the project for them. If "Preferences" says "Save Career profile to project: yes", just do it. If not, ask once in one line whether you can. If saving doesn't work, keep the latest block in this chat and hand over the updated file once, at the end of the chat, with the upload steps: download it, open the project, delete the old Career profile from the project knowledge on the right, then click **+** there and upload this one.
 6. Refresh the page and say what changed in one line, plus a cheer when it earns one ("That's 5 this week, goal hit!").
 

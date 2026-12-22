@@ -40,7 +40,7 @@ Keep it to one screen:
 - **60 to 79:** for each gap, ask whether they've done anything close. If they can cover the gaps honestly, offer the resume. If not, suggest skipping or applying only if they're excited about it.
 - **Under 60, or a deal-breaker:** suggest skipping, kindly, and say what kind of posting would score higher for them.
 
-Save the job to their tracker as "Saved", with the score and the call, using the job tracker skill, and say so in a few words. If they'd rather not track it, they can just say so.
+Save the job to their tracker with the job tracker skill, with the score and the call, and say so in a few words: as "Saved" for an apply or an apply-if, or as "Closed" with "Skipped: [score]" in its notes for a skip, so skipped jobs don't crowd the pipeline. If they decide to apply to a skip anyway, move it to "Saved". If they'd rather not track it, they can just say so.
 
 ## Step 5: Their review
 

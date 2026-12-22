@@ -18,7 +18,7 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 | **Cover letter writer** | A short, specific cover letter in your voice, made from your master cover letter, as a Claude Doc you can export to PDF or Word. |
 | **Interview prep** | Company briefing, interviewer research from their LinkedIn profile PDF, your pitch, likely questions with STAR answers, questions to ask, mock practice, salary prep and optional thank-you notes. |
 | **Check-in** | Feels like a buddy who remembers. Each chat opens with a warm line about your progress and where you left off. Say "I'm done for today" for a recap and your next 1 to 3 steps. Fridays bring a weekly review, and your follow-ups, interviews and thank-you notes can go on your calendar with alerts built in. |
-| **Job tracker** | A page that keeps score as you go: a weekly goal with a streak, what's due next, your pipeline, the people you're reaching out to and milestones to unlock. You never update it by hand. Just tell Claude what happened. |
+| **Job tracker** | A page that keeps score as you go: a weekly goal with a streak, what's due next, your pipeline, the people you're reaching out to and milestones to unlock. You never update it by hand. Just tell Claude what happened. Each chat shows a fresh copy built from your Career profile, so the newest one is always current. |
 | **Landed it** | The happy ending. When you accept an offer, Buddy celebrates with Your Bounce Back Story, a tappable look back at your whole search, helps you update LinkedIn and turn off Open to Work, drafts a celebration post and thank-you notes for the people who helped, closes out your other applications kindly and gets you ready for your first week. |
 
 ## What you need

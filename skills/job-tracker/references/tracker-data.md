@@ -43,6 +43,8 @@ The "Applications" section of the Career profile holds one JSON block in this sh
 ```
 
 - `stage` is one of: Saved, Applied, Interviewing, Offer, Closed.
+- An interview can carry `thankYouWanted`: false when their thank-you setting is "sometimes" and they said no to a note for that interview. Leave it out otherwise.
+- A job the job review said to skip goes in as "Closed", with "Skipped: [score]" in `notes`.
 - `fit` is the job review score, or "" if there isn't one.
 - `id` can be any short unique text. Keep existing ids when you update an entry.
 - Leave out nothing: use "" for unknown text and [] for no interviews.

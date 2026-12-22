@@ -30,7 +30,7 @@ After any change, save the Career profile to the project for them, as getting st
 
 ## Welcome back (start of a chat)
 
-If the chat opens with a clear ask ("score this job"), do the ask first and keep the welcome to one line at the top. If the tracker shows they've landed a job (`landed` is filled in), skip the job search nudges: celebrate in one line and offer whatever's left from the landed-it skill, like thank-you notes or first-week prep. Otherwise:
+If the chat opens with a clear ask ("score this job"), do the ask first and keep the welcome to one line at the top. If "Setup progress" in the Career profile isn't done, say in one line which setup step they're up to and offer to pick it up with the getting started skill. If the tracker shows they've landed a job (`landed` is filled in), skip the job search nudges: celebrate in one line and offer whatever's left from the landed-it skill, like thank-you notes or first-week prep. Otherwise:
 
 1. Read the Career profile.
 2. **One warm line** tied to their own progress, following `references/encouragement.md`.

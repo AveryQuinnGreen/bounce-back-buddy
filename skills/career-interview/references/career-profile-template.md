@@ -6,6 +6,7 @@ Last updated: [date]
 
 ## What I'm looking for
 - Target roles:
+- Target companies (up to 10):
 - Location and work style (remote, hybrid, office):
 - Longest commute I'd take:
 - Lowest pay I'd take (optional):
@@ -13,7 +14,7 @@ Last updated: [date]
 - Timeline to land something:
 
 ## Preferences
-- Thank-you notes after interviews: [yes / no / sometimes]
+- Thank-you notes after interviews: [yes / no / sometimes, so Buddy asks after each interview]
 - Resume and cover letter tool: [Claude Docs / Word / Google Docs]
 - Weekly application goal: 5
 - Shared at setup: [current resume / LinkedIn profile PDF / neither]
@@ -28,7 +29,7 @@ Last updated: [date]
 ## My files
 - Master resume:
 - Master cover letter:
-- Application tracker:
+- Application tracker: rebuilt from the Applications section below in each chat. The newest chat that showed it has the current page.
 
 ## My voice
 - Voice notes:
@@ -81,7 +82,7 @@ The people to reach out to live in the tracker, in the "outreach" list under App
 Kept by Claude for the job tracker. Just tell Claude what happens in chat; no need to edit this by hand.
 
 ```json
-{"updatedAt": 0, "applications": [], "outreach": []}
+{"updatedAt": 0, "applications": [], "outreach": [], "landed": {}}
 ```
 
 ## Progress log
@@ -91,6 +92,18 @@ Newest first. One short entry per session, added by Claude at each wrap-up. The 
 ## Layoff to-do
 From getting started, if you wanted it. Claude ticks items off as you tell it.
 - [ ] [item]
+
+## Setup progress
+Getting started ticks each step as it's done, so a new chat picks up where setup stopped. A skipped step counts as done.
+- [ ] Basics
+- [ ] Current resume and LinkedIn
+- [ ] Voice samples
+- [ ] Career interview
+- [ ] LinkedIn refresh
+- [ ] Master resume and master cover letter
+- [ ] Tracker and reminders
+- [ ] Review
+- Status: [in progress / done]
 
 ## Interview progress
 - Status: [not started / paused / done]

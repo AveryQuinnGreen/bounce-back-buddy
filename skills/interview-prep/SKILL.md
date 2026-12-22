@@ -26,6 +26,8 @@ Ask what they want help with most. Do the parts they pick, in this order by defa
 
 Search the web and give a one-screen briefing: what the company does and for whom, how it makes money, recent news from the last six months, competitors, and anything about the team or role worth knowing. Name your sources with links. Say when something is your inference rather than a fact.
 
+If you can't search the web here, say so in one line and ask them to paste the company's About page (and any recent news they've seen). Build the briefing from that and the posting only, and say it may be missing recent news.
+
 ## Step 3: Interviewer research
 
 From each uploaded profile: their role, how long they've been there, their background, and what they likely care about in this hire. Point out real common ground (same past company, school, field or interest) they could mention naturally. Use only what's in the PDF.
@@ -48,7 +50,7 @@ Offer a practice round, following `references/mock-interview.md`. One question a
 
 ## Step 8: Salary (when they ask, or when an offer comes)
 
-Follow `references/salary.md`. Research the pay range for the role and location from sources you name, compare it with their floor in the Career profile, and help them rehearse the conversation. The numbers and the decision are theirs.
+Follow `references/salary.md`. Research the pay range for the role and location from sources you name (without web search, work from the posting's range and anything they've found, and say so), compare it with their floor in the Career profile, and help them rehearse the conversation. The numbers and the decision are theirs.
 
 ## Step 9: After the interview
 

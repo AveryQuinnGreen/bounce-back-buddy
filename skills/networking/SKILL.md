@@ -21,8 +21,8 @@ Do this before they start applying. Most new jobs come through people they alrea
 
 ## Step 1: Gather
 
-1. Read the Career profile: target roles, target companies, location, field, the last three roles (note which company just laid them off), and the champions from the career interview (people who'd vouch for them).
-2. Ask for their dream or target companies, up to ten. "No idea yet" is fine; Piece 2 can wait.
+1. Read the Career profile: target roles, target companies (under "What I'm looking for"), location, field, the last three roles (note which company just laid them off), and the champions from the career interview (people who'd vouch for them).
+2. Only if the Career profile has no target companies yet, ask for up to ten. "No idea yet" is fine; Piece 2 can wait. Save any they give under "Target companies" in the Career profile, so nobody asks again.
 
 ## Step 2: Piece 1, people already in your network
 

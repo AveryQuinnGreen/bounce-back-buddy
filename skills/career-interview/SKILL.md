@@ -68,7 +68,7 @@ When they say "pause" or need to stop:
 2. Show a short highlight reel: their top three to five wins with numbers, and their three stories, one line each.
 3. **Their review.** Ask them to check every fact, number and date, and to flag anything that's off or that they'd rather not claim. Fix it all before anything else uses it.
 4. Save the Career profile: save it to the project for them, as getting started's "Saving the Career profile" describes: ask once if you can, then just do it; if saving doesn't work, give them the file with the upload steps. If "Preferences" already says "Save Career profile to project: yes", just save it and say so in one line.
-5. If getting started brought you here, go back to it for the next step. Otherwise, offer to sharpen their LinkedIn now that you know their story, or to "go deeper".
+5. Tick "Career interview" in "Setup progress" if it's there. If getting started brought you here, or "Setup progress" shows setup isn't finished (for example, after a paused interview picked up in a new chat), carry on with getting started's next step. Otherwise, offer to sharpen their LinkedIn now that you know their story, or to "go deeper".
 
 ## Coming back later
 
