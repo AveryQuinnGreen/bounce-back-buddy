@@ -29,7 +29,7 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 
 ## Install it (no terminal needed)
 
-1. In Claude on the web or the desktop app, open **Customize**, then **Plugins**.
+1. In Claude on the web or the desktop app, open **Plugins** in the sidebar (**Customize**, then **Plugins**, on some accounts).
 2. Click **Add**, choose **Add marketplace**, then **Add from a repository**.
 3. Paste this repository's address: `AveryQuinnGreen/bounce-back-buddy`
 4. Find **Bounce Back Buddy** in the list and install it.
