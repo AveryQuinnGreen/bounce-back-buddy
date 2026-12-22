@@ -29,12 +29,16 @@ It's built on a real job search that worked. Claude drafts, checks and coaches. 
 
 ## Install it (no terminal needed)
 
-1. In Claude on the web or the desktop app, open **Plugins** in the sidebar (**Customize**, then **Plugins**, on some accounts).
+1. In Claude on the web or the desktop app, open **Customize** in the left sidebar (or go to claude.ai/customize), then the **Plugins** tab.
 2. Click **Add**, choose **Add marketplace**, then **Add from a repository**.
 3. Paste this repository's address: `AveryQuinnGreen/bounce-back-buddy`
-4. Find **Bounce Back Buddy** in the list and install it.
+4. Open the **Discover** tab, select **Bounce Back Buddy** and click **Add**.
 
-Using Claude Code? Run `/plugin marketplace add AveryQuinnGreen/bounce-back-buddy`, then `/plugin install bounce-back-buddy@bounce-back-buddy`.
+Once it's added, it works in your chats on the web, the desktop app and the phone app. Adding it this way also lets it pick up updates from this repository.
+
+Can't add a marketplace (some work accounts block it)? At the top of this page, click **Code**, then **Download ZIP**. Then in **Customize > Plugins** choose **Add**, then **Upload plugin**, and pick the zip. Uploaded copies don't update on their own, so download a fresh zip now and then.
+
+Using Claude Code? Run `/plugin install bounce-back-buddy --marketplace AveryQuinnGreen/bounce-back-buddy`. On an older version, run `/plugin marketplace add AveryQuinnGreen/bounce-back-buddy`, then `/plugin install bounce-back-buddy@bounce-back-buddy`.
 
 ## Start
 
