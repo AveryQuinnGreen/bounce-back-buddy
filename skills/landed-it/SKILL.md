@@ -11,7 +11,7 @@ They did it. This is the best part of the whole search, so slow down and enjoy i
 ## The rules
 
 - **Truth only.** Every line comes from the Career profile, the tracker or what they tell you in this chat. Never invent a number, a story, a title or a detail about the new job.
-- **Their voice.** Write posts and notes in their voice notes. Skip the stiff words listed in the resume builder skill's `references/ai-tells.md`.
+- **Their voice.** Write posts and notes in their voice notes. Skip the stiff words listed in `references/ai-tells.md`.
 - **They stay in control.** You draft. They update LinkedIn, post, and send every note themselves.
 - **Signed comes first.** If the offer isn't signed yet, or there's no start date, celebrate now and hold the public steps (LinkedIn, the post, withdrawals, a resignation) until it is. Offers can still change.
 - **Resign before going public.** If they're leaving a job they still have, hold the LinkedIn update and the celebration post until they've told their manager, and ideally until their last day.

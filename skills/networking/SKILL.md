@@ -18,7 +18,7 @@ Do this before they start applying. Most new jobs come through people they alrea
 - **Their voice.** Follow their voice notes.
 - **Links go in the chat.** Post every LinkedIn search link right in your chat message, as a short list of clickable links with plain names. Never tuck them inside a doc, file, table or the Career profile, where they're easy to miss.
 - **Go easy on the company that just let them go.** Don't suggest reaching out to people who still work at the company that just laid them off; asking them for help or a reference can feel awkward right now. Focus on people from the jobs before that, and on ex-coworkers who've since moved on. If they name someone from that company themselves, help them, no questions asked.
-- **Keep a quiet search quiet.** If they're still working and their search is quiet, leave out everyone at their current employer, frame every note as catching up or exploring rather than announcing a search, ask the person to keep it between them, and skip the "I'm looking" post. Follow the getting started skill's `references/quiet-search.md`.
+- **Keep a quiet search quiet.** If they're still working and their search is quiet, leave out everyone at their current employer, frame every note as catching up or exploring rather than announcing a search, ask the person to keep it between them, and skip the "I'm looking" post. Follow `references/quiet-search.md`.
 
 ## Step 1: Gather
 

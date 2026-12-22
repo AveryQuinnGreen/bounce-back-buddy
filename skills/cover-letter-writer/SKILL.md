@@ -11,7 +11,7 @@ A good cover letter is short, specific and sounds like a real person. You write 
 ## The rules
 
 - **Truth only.** Use only facts from the Career profile or this chat. Respect "Things not to claim".
-- **Their voice.** Follow their voice notes and avoid the stiff words listed in the resume builder skill's `references/ai-tells.md`.
+- **Their voice.** Follow their voice notes and avoid the stiff words listed in `references/ai-tells.md`.
 - **They stay in control.** You draft. They review and send.
 
 ## Step 1: Gather

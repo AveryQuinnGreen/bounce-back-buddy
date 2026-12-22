@@ -93,6 +93,14 @@ Read the full [Privacy](PRIVACY.md) policy.
 
 Got the job, or found something confusing? [Share feedback](https://github.com/AveryQuinnGreen/bounce-back-buddy/issues/new/choose). It's a short form: pick **Share feedback** to tell us how it went, or **Report a problem** if something broke. Answers show up publicly in this repository's Issues, so leave out personal details.
 
+## Editing Buddy
+
+Each skill keeps its own copy of any file it reads, because a skill may not be able to open files in another skill's folder. If you change one of these, change every copy:
+
+- `ai-tells.md` (the stiff-word list): resume-builder, cover-letter-writer and landed-it, each in `references/`
+- `quiet-search.md`: getting-started, networking and interview-prep, each in `references/`
+- `career-profile-template.md`: career-interview and getting-started, each in `references/`
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
