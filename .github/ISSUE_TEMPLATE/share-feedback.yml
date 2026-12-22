@@ -1,0 +1,48 @@
+name: Share feedback
+description: Tell us how Bounce Back Buddy worked for you. It takes about two minutes.
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Bounce Back Buddy! Your answers help make it better for the next person.
+
+        Heads up: everything you write here is public, so please leave out personal details like your employer, contact info or anything you'd rather keep private.
+  - type: textarea
+    id: used-for
+    attributes:
+      label: What did you use Buddy for?
+      description: For example, getting set up, networking, a tailored resume, interview prep or landing the job.
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked well?
+    validations:
+      required: false
+  - type: textarea
+    id: missing
+    attributes:
+      label: What was missing or could be better?
+    validations:
+      required: false
+  - type: dropdown
+    id: rating
+    attributes:
+      label: How would you rate Buddy overall?
+      options:
+        - "5: Loved it"
+        - "4: Really helpful"
+        - "3: It was okay"
+        - "2: Not very helpful"
+        - "1: Didn't help"
+    validations:
+      required: true
+  - type: textarea
+    id: anything-else
+    attributes:
+      label: Anything else? Got the job? We'd love to hear it.
+    validations:
+      required: false

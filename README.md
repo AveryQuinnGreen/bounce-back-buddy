@@ -86,7 +86,7 @@ Read the full [Privacy](PRIVACY.md) policy.
 
 ## Feedback
 
-Found something confusing, or got the job? Open an issue in this repository. We'd love to hear how it went.
+Got the job, or found something confusing? [Share feedback](https://github.com/AveryQuinnGreen/bounce-back-buddy/issues/new/choose). It's a short form: pick **Share feedback** to tell us how it went, or **Report a problem** if something broke. Answers show up publicly in this repository's Issues, so leave out personal details.
 
 ## License
 

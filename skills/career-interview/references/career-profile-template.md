@@ -27,6 +27,7 @@ Last updated: [date]
 - Reminders: [added to my calendar / calendar file / none]
 - Morning recap: [set up / no]
 - Last weekly review: [date]
+- Last feedback ask: [date]
 
 ## My files
 - Master resume:

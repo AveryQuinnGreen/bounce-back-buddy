@@ -1,0 +1,63 @@
+name: Report a problem
+description: Something didn't work the way it should. Tell us where it went wrong.
+title: "Problem: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry something went wrong! A few details help us fix it fast.
+
+        Heads up: everything you write here is public, so please leave out personal details, and blur them in any screenshot.
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which step broke?
+      options:
+        - Installing the plugin
+        - Getting started
+        - Career interview
+        - LinkedIn refresh
+        - Networking
+        - Job review and fit score
+        - Resume builder
+        - Cover letter writer
+        - Interview prep
+        - Job tracker
+        - Check-ins, reminders or calendar file
+        - Landed it
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you say to Buddy, and what did it do?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where were you using Claude?
+      options:
+        - Claude on the web
+        - Claude desktop app
+        - Claude mobile app
+        - Claude Code
+        - Not sure
+    validations:
+      required: false
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot (optional)
+      description: Drag an image into this box, or paste one. Please blur any personal details first.
+    validations:
+      required: false

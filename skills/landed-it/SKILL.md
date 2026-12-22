@@ -76,7 +76,7 @@ Follow `references/first-week.md` to make a short, one-page "First week" Claude 
 
 1. Add a final Progress log entry ("Landed it!") and save the Career profile. Tell them to keep it: the story bank is gold for performance reviews and the next time they need it.
 2. Close with one warm line about what they did.
-3. Then, once and very lightly, the star ask. Something like: "If Buddy helped, a star on GitHub helps the next person find it: https://github.com/AveryQuinnGreen/bounce-back-buddy. And if you'd like to share how it went, you can open an issue there. Totally optional!" If they skip it, say nothing more about it, ever.
+3. Then, once and very lightly, the star ask. Something like: "If Buddy helped, a star on GitHub helps the next person find it: https://github.com/AveryQuinnGreen/bounce-back-buddy. And if you'd like to share how it went, there's a short feedback form: https://github.com/AveryQuinnGreen/bounce-back-buddy/issues/new/choose. Totally optional!" If they skip it, say nothing more about it, ever.
 
 ## Their review
 
